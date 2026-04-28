@@ -7,30 +7,30 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="lg:grid lg:grid-cols-12 lg:gap-8 items-center">
                 <div class="sm:text-center md:max-w-2xl md:mx-auto lg:col-span-6 lg:text-left">
-                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 text-blue-600 text-sm font-semibold mb-8 border border-blue-100">
-                        <span class="relative flex h-2 w-2">
-                          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-uv-green-400 opacity-75"></span>
-                          <span class="relative inline-flex rounded-full h-2 w-2 bg-uv-green-500"></span>
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold mb-8 border border-emerald-100 shadow-sm">
+                        <span class="relative flex h-3 w-3">
+                          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                          <span class="relative inline-flex rounded-full h-3 w-3 bg-emerald-500"></span>
                         </span>
-                        Inscriptions ouvertes 2026-2027
+                        CAMPAGNE D'INSCRIPTION 2026 • OUVERTE
                     </div>
                     
-                    <h1 class="text-5xl md:text-6xl font-extrabold tracking-tight text-slate-900 mb-6 leading-tight">
-                        Sciences <span class="text-transparent bg-clip-text bg-gradient-to-r from-uv-green-600 to-uv-yellow-600">Informatiques</span><br/>
-                        & Applications
+                    <h1 class="text-6xl md:text-7xl font-black tracking-tighter text-slate-900 mb-6 leading-[0.95]">
+                        Devenez l'Architecte du <br/>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 via-teal-500 to-sky-600">Futur Numérique</span>
                     </h1>
                     
-                    <p class="mt-3 text-lg text-slate-600 sm:mt-5 sm:text-xl lg:text-lg xl:text-xl mb-8">
-                        Façonnez le futur numérique avec la Licence de l'UVBF. Maîtrisez le développement logiciel, la sécurité des réseaux, l'intelligence artificielle et la gestion de projets informatiques complexes.
+                    <p class="mt-6 text-lg text-slate-600 sm:text-xl lg:text-lg xl:text-xl mb-10 leading-relaxed max-w-xl">
+                        Maîtrisez les technologies de pointe à l'UVBF. Notre Licence en Sciences Informatiques vous propulse au cœur de l'innovation mondiale : IA, Cyber-sécurité et Développement de haut niveau.
                     </p>
                     
-                    <div class="flex flex-col sm:flex-row gap-4 sm:justify-center lg:justify-start">
-                        <a href="{{ route('preinscriptions.create') }}" class="w-full sm:w-auto px-8 py-4 rounded-full bg-slate-900 text-white font-semibold hover:bg-slate-800 transition transform hover:-translate-y-1 shadow-xl flex justify-center items-center gap-2">
-                            Pré-inscription en ligne
-                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    <div class="flex flex-col sm:flex-row gap-5 sm:justify-center lg:justify-start">
+                        <a href="{{ route('preinscriptions.create') }}" class="group w-full sm:w-auto px-10 py-5 rounded-2xl bg-slate-900 text-white font-bold hover:bg-slate-800 transition-all duration-300 shadow-2xl hover:shadow-emerald-500/20 flex justify-center items-center gap-3">
+                            Postuler maintenant
+                            <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
                         </a>
-                        <a href="{{ route('public.formations') }}" class="w-full sm:w-auto px-8 py-4 rounded-full bg-white text-slate-700 font-semibold border-2 border-slate-200 hover:border-slate-300 hover:bg-slate-50 transition flex justify-center items-center gap-2">
-                            Découvrir le programme
+                        <a href="{{ route('public.formations') }}" class="w-full sm:w-auto px-10 py-5 rounded-2xl bg-white text-slate-700 font-bold border-2 border-slate-100 hover:border-emerald-200 hover:bg-emerald-50/30 transition-all flex justify-center items-center gap-2">
+                            Explorer le cursus
                         </a>
                     </div>
                 </div>
