@@ -3,114 +3,117 @@
 @section('title', 'Accueil - UVBF Promotion')
 
 @section('content')
-    <!-- Hero Section -->
-    <div class="bg-slate-50 relative overflow-hidden pt-12 pb-24 lg:pt-20 lg:pb-32">
-        <!-- Décorations de fond -->
-        <div class="absolute top-0 right-0 -mt-24 -mr-24 w-[600px] h-[600px] bg-[#006837]/5 rounded-full blur-3xl"></div>
-        <div class="absolute bottom-0 left-0 -mb-24 -ml-24 w-96 h-96 bg-emerald-500/5 rounded-full blur-3xl"></div>
+    <!-- Hero Section Prestige -->
+    <div class="bg-white relative overflow-hidden pt-12 pb-24 lg:pt-20 lg:pb-32">
+        <!-- Effets de lumière (Mesh Gradients) -->
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full opacity-30 pointer-events-none">
+            <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-emerald-100 rounded-full blur-[120px] -mr-48 -mt-24"></div>
+            <div class="absolute bottom-0 left-0 w-[500px] h-[500px] bg-slate-100 rounded-full blur-[120px] -ml-48 -mb-24"></div>
+        </div>
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="lg:grid lg:grid-cols-12 lg:gap-16 items-center">
-                <div class="sm:text-center md:max-w-3xl md:mx-auto lg:col-span-7 lg:text-left" data-aos="fade-right">
-                    <div class="inline-flex items-center gap-2 px-5 py-2 rounded-2xl bg-white text-[#006837] text-[11px] font-black uppercase tracking-[0.2em] mb-10 shadow-sm border border-slate-200/60">
-                        <span class="relative flex h-2 w-2">
-                          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#006837] opacity-75"></span>
-                          <span class="relative inline-flex rounded-full h-2 w-2 bg-[#006837]"></span>
-                        </span>
-                        Inscriptions 2026 Ouvertes
-                    </div>
-                    
-                    <h1 class="text-6xl md:text-8xl font-black tracking-tighter text-slate-900 mb-8 leading-[0.9]">
-                        L'Excellence <br/>
-                        <span class="text-[#006837]">Numérique.</span>
-                    </h1>
-                    
-                    <p class="mt-8 text-xl text-slate-500 font-medium leading-relaxed max-w-2xl mb-12">
-                        Rejoignez l'élite technologique de l'UVBF. Une formation universitaire flexible, innovante et reconnue pour bâtir votre carrière internationale.
-                    </p>
-                    
-                    <div class="flex flex-col sm:flex-row gap-6 sm:justify-center lg:justify-start items-center">
-                        <a href="{{ route('preinscriptions.create') }}" style="background-color: #006837;" class="group w-full sm:w-auto px-10 py-5 rounded-[2rem] text-white font-black text-xs uppercase tracking-widest hover:scale-105 transition-all duration-500 shadow-2xl shadow-emerald-900/30 flex justify-center items-center gap-4">
-                            Postuler maintenant
-                            <div class="w-8 h-8 bg-white/20 rounded-full flex items-center justify-center group-hover:rotate-45 transition-transform">
-                                <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M14 5l7 7-7 7"></path></svg>
-                            </div>
-                        </a>
-                        <a href="{{ route('public.formations') }}" class="group w-full sm:w-auto px-10 py-5 rounded-[2rem] bg-white text-slate-900 font-black text-xs uppercase tracking-widest border border-slate-200 hover:border-[#006837] hover:text-[#006837] transition-all duration-500 flex justify-center items-center gap-2 shadow-xl shadow-slate-200/50">
-                            Voir le cursus
-                        </a>
-                    </div>
+            <div class="text-center max-w-4xl mx-auto mb-16" data-aos="fade-up">
+                <div class="inline-flex items-center gap-3 px-6 py-2.5 rounded-full bg-slate-50 text-slate-900 text-[10px] font-black uppercase tracking-[0.3em] mb-12 border border-slate-200 shadow-sm">
+                    <span class="w-2 h-2 rounded-full bg-[#006837] animate-pulse"></span>
+                    Université Virtuelle du Burkina Faso
                 </div>
                 
-                <div class="mt-16 lg:mt-0 lg:col-span-5 relative" data-aos="zoom-in" data-aos-delay="200">
-                    <div class="relative mx-auto w-full rounded-[4rem] shadow-[0_50px_100px_-20px_rgba(0,0,0,0.25)] overflow-hidden border-[12px] border-white bg-white">
-                        <img class="w-full aspect-[4/5] object-cover" src="https://images.unsplash.com/photo-1531482615713-2afd69097998?q=80&w=1470&auto=format&fit=crop" alt="Innovation UVBF">
-                        <div class="absolute inset-0 bg-gradient-to-t from-[#006837]/20 to-transparent"></div>
-                    </div>
-                    <!-- Élément flottant -->
-                    <div class="absolute -bottom-8 -left-8 bg-white p-6 rounded-3xl shadow-2xl border border-slate-100 hidden md:block animate-bounce" style="animation-duration: 3s;">
-                        <div class="text-[10px] font-black uppercase tracking-widest text-[#006837] mb-1">Taux d'insertion</div>
-                        <div class="text-3xl font-black text-slate-900 leading-none">92%</div>
-                    </div>
+                <h1 class="text-6xl md:text-9xl font-black tracking-tight text-slate-900 mb-10 leading-[0.85]">
+                    L'Avenir est <br/>
+                    <span class="text-[#006837] italic font-serif">Maintenant.</span>
+                </h1>
+                
+                <p class="text-xl md:text-2xl text-slate-500 font-medium leading-relaxed max-w-3xl mx-auto mb-14">
+                    Propulsez votre carrière avec une formation de classe mondiale, 100% numérique et adaptée aux défis de demain.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+                    <a href="{{ route('preinscriptions.create') }}" style="background-color: #006837;" class="group px-12 py-6 rounded-2xl text-white font-black text-xs uppercase tracking-widest hover:scale-105 transition-all duration-500 shadow-2xl shadow-emerald-900/30 flex items-center gap-6">
+                        Postuler maintenant
+                        <svg class="w-5 h-5 group-hover:translate-x-2 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    </a>
+                    <a href="{{ route('public.formations') }}" class="px-12 py-6 rounded-2xl bg-white text-slate-900 font-black text-xs uppercase tracking-widest border border-slate-200 hover:border-[#006837] transition-all duration-500">
+                        Voir les programmes
+                    </a>
+                </div>
+            </div>
+
+            <!-- Image de présentation (Plus large et centrée) -->
+            <div class="relative mt-20" data-aos="fade-up" data-aos-delay="300">
+                <div class="relative mx-auto max-w-6xl rounded-[3.5rem] shadow-[0_60px_100px_-20px_rgba(0,0,0,0.15)] overflow-hidden border-[16px] border-white bg-slate-100">
+                    <img class="w-full aspect-[21/9] object-cover brightness-95" src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=80&w=1470&auto=format&fit=crop" alt="Étudiants connectés">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+                </div>
+                
+                <!-- Statistiques flottantes -->
+                <div class="absolute -top-10 -left-10 bg-[#006837] p-8 rounded-[2.5rem] shadow-2xl text-white hidden lg:block transform -rotate-3 hover:rotate-0 transition-transform cursor-default">
+                    <div class="text-[10px] font-black uppercase tracking-widest opacity-60 mb-2">Diplômés</div>
+                    <div class="text-4xl font-black tracking-tighter leading-none">+12,500</div>
+                </div>
+                
+                <div class="absolute -bottom-10 -right-10 bg-white p-8 rounded-[2.5rem] shadow-2xl border border-slate-100 hidden lg:block transform rotate-3 hover:rotate-0 transition-transform cursor-default">
+                    <div class="text-[10px] font-black uppercase tracking-widest text-[#006837] mb-2">Connectivité</div>
+                    <div class="text-4xl font-black text-slate-900 tracking-tighter leading-none">100%</div>
                 </div>
             </div>
         </div>
     </div>
 
-    <!-- Section Chiffres Clés -->
-    <div class="bg-white py-20 border-y border-slate-50">
+    <!-- Section Chiffres Clés (Style Prestige) -->
+    <div class="bg-white py-24 border-y border-slate-100">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-12 text-center">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-16 text-center">
                 <div data-aos="fade-up" data-aos-delay="100">
-                    <div class="text-5xl font-black text-slate-900 mb-2 tracking-tighter">5000+</div>
-                    <div class="text-[10px] font-bold text-[#008b38] uppercase tracking-[0.2em]">Étudiants</div>
+                    <div class="text-6xl font-black text-slate-900 mb-3 tracking-tighter italic font-serif">5k+</div>
+                    <div class="text-[10px] font-black text-slate-400 uppercase tracking-[0.3em]">Étudiants Actifs</div>
                 </div>
                 <div data-aos="fade-up" data-aos-delay="200">
-                    <div class="text-5xl font-black text-slate-900 mb-2 tracking-tighter">50+</div>
-                    <div class="text-[10px] font-bold text-[#008b38] uppercase tracking-[0.2em]">Experts</div>
+                    <div class="text-6xl font-black text-slate-900 mb-3 tracking-tighter italic font-serif">60+</div>
+                    <div class="text-[10px] font-black text-slate-400 uppercase tracking-[0.3em]">Experts & Docteurs</div>
                 </div>
                 <div data-aos="fade-up" data-aos-delay="300">
-                    <div class="text-5xl font-black text-slate-900 mb-2 tracking-tighter">100%</div>
-                    <div class="text-[10px] font-bold text-[#008b38] uppercase tracking-[0.2em]">En Ligne</div>
+                    <div class="text-6xl font-black text-slate-900 mb-3 tracking-tighter italic font-serif">100%</div>
+                    <div class="text-[10px] font-black text-slate-400 uppercase tracking-[0.3em]">Digital & Flexible</div>
                 </div>
                 <div data-aos="fade-up" data-aos-delay="400">
-                    <div class="text-5xl font-black text-slate-900 mb-2 tracking-tighter">24/7</div>
-                    <div class="text-[10px] font-bold text-[#008b38] uppercase tracking-[0.2em]">Support</div>
+                    <div class="text-6xl font-black text-slate-900 mb-3 tracking-tighter italic font-serif">24/7</div>
+                    <div class="text-[10px] font-black text-slate-400 uppercase tracking-[0.3em]">Accès Ressources</div>
                 </div>
             </div>
         </div>
     </div>
 
-    <!-- Vidéo & Innovation -->
-    <div class="bg-slate-50 py-24">
+    <!-- Vidéo & Excellence (Style Épuré) -->
+    <div class="bg-slate-50 py-32">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-24 items-center">
                 <div data-aos="fade-right">
-                    <h2 class="text-4xl font-black text-slate-900 tracking-tight mb-6">Au cœur de l'excellence numérique</h2>
-                    <p class="text-lg text-slate-600 mb-8 leading-relaxed">
-                        L'UVBF ne se contente pas d'enseigner ; elle forge les talents. Découvrez comment nos programmes transforment la passion pour la technologie en carrières de classe mondiale.
+                    <div class="w-16 h-1 bg-[#006837] mb-8"></div>
+                    <h2 class="text-5xl font-black text-slate-900 tracking-tight mb-10 leading-tight">Au cœur de <br/> l'excellence numérique</h2>
+                    <p class="text-xl text-slate-500 mb-12 leading-relaxed font-medium">
+                        L'UVBF forge les talents de demain. Découvrez comment nos programmes transforment la passion pour la technologie en carrières de classe mondiale.
                     </p>
-                    <div class="space-y-4 mb-10">
-                        <div class="flex items-center gap-4">
-                            <div class="w-6 h-6 rounded-full bg-[#008b38]/10 text-[#008b38] flex items-center justify-center">
-                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg>
+                    <div class="space-y-6 mb-12">
+                        <div class="flex items-center gap-5">
+                            <div class="w-12 h-12 rounded-2xl bg-white text-[#006837] flex items-center justify-center shadow-sm">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
                             </div>
-                            <span class="font-bold text-slate-800 text-sm">Apprentissage flexible et immersif</span>
+                            <span class="font-bold text-slate-800">Diplômes certifiés et reconnus</span>
                         </div>
-                        <div class="flex items-center gap-4">
-                            <div class="w-6 h-6 rounded-full bg-[#008b38]/10 text-[#008b38] flex items-center justify-center">
-                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg>
+                        <div class="flex items-center gap-5">
+                            <div class="w-12 h-12 rounded-2xl bg-white text-[#006837] flex items-center justify-center shadow-sm">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
                             </div>
-                            <span class="font-bold text-slate-800 text-sm">Diplômes reconnus internationalement</span>
+                            <span class="font-bold text-slate-800">Accompagnement personnalisé</span>
                         </div>
                     </div>
-                    <a href="https://www.youtube.com/channel/UCKZY8DjkR6X9HC-Z7VOHErQ" target="_blank" class="inline-flex items-center gap-3 text-[#008b38] font-bold hover:gap-4 transition-all">
-                        Découvrir notre chaîne YouTube
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    <a href="https://www.youtube.com/channel/UCKZY8DjkR6X9HC-Z7VOHErQ" target="_blank" class="inline-flex items-center gap-4 text-[#006837] font-black text-xs uppercase tracking-widest hover:gap-6 transition-all">
+                        Découvrir la vie à l'UVBF
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
                     </a>
                 </div>
                 <div class="relative" data-aos="fade-left">
-                    <div class="relative pb-[56.25%] h-0 rounded-[2rem] shadow-2xl overflow-hidden border-8 border-white">
+                    <div class="relative pb-[56.25%] h-0 rounded-[3rem] shadow-[0_40px_80px_-15px_rgba(0,0,0,0.2)] overflow-hidden border-[12px] border-white">
                         <iframe class="absolute top-0 left-0 w-full h-full" src="https://www.youtube.com/embed/ij6vhQc_lu0?rel=0" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                     </div>
                 </div>
@@ -118,34 +121,27 @@
         </div>
     </div>
 
-    <!-- Section Grille d'images -->
-    <div class="bg-white py-24">
+    <!-- Galerie Inspiration -->
+    <div class="bg-white py-32">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-                <div class="group relative rounded-3xl overflow-hidden h-72 shadow-xl" data-aos="fade-up">
-                    <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1471&auto=format&fit=crop" alt="Campus">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end p-6">
-                        <p class="text-white font-bold">Campus Digital</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+                @php
+                    $images = [
+                        'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1471&auto=format&fit=crop',
+                        'https://images.unsplash.com/photo-1516321497487-e288fb19713f?q=80&w=1470&auto=format&fit=crop',
+                        'https://images.unsplash.com/photo-1559136555-9303baea8ebd?q=80&w=1470&auto=format&fit=crop',
+                        'https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1470&auto=format&fit=crop'
+                    ];
+                    $labels = ['Excellence', 'Innovation', 'Réussite', 'Communauté'];
+                @endphp
+                @foreach($images as $index => $img)
+                    <div class="group relative rounded-[2.5rem] overflow-hidden h-96 shadow-xl hover:shadow-2xl transition-all duration-500" data-aos="fade-up" data-aos-delay="{{ $index * 100 }}">
+                        <img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 group-hover:scale-110" src="{{ $img }}" alt="Gallery image">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-10">
+                            <p class="text-white font-black text-xs uppercase tracking-[0.4em]">{{ $labels[$index] }}</p>
+                        </div>
                     </div>
-                </div>
-                <div class="group relative rounded-3xl overflow-hidden h-72 shadow-xl" data-aos="fade-up" data-aos-delay="100">
-                    <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?q=80&w=1470&auto=format&fit=crop" alt="Ressources">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end p-6">
-                        <p class="text-white font-bold">Ressources 24/7</p>
-                    </div>
-                </div>
-                <div class="group relative rounded-3xl overflow-hidden h-72 shadow-xl" data-aos="fade-up" data-aos-delay="200">
-                    <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?q=80&w=1470&auto=format&fit=crop" alt="Innovation">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end p-6">
-                        <p class="text-white font-bold">Innovation</p>
-                    </div>
-                </div>
-                <div class="group relative rounded-3xl overflow-hidden h-72 shadow-xl" data-aos="fade-up" data-aos-delay="300">
-                    <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1470&auto=format&fit=crop" alt="Communauté">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end p-6">
-                        <p class="text-white font-bold">Communauté</p>
-                    </div>
-                </div>
+                @endforeach
             </div>
         </div>
     </div>

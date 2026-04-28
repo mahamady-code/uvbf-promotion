@@ -2,12 +2,20 @@
 @section('title', 'Contact - UVBF')
 
 @section('content')
-<div style="background-color: #006837;" class="py-24 sm:py-32 relative overflow-hidden">
-    <div class="absolute top-0 right-0 -mt-20 -mr-20 w-96 h-96 bg-white/5 rounded-full blur-3xl"></div>
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white relative z-10">
-        <h2 class="text-xs font-black uppercase tracking-[0.4em] opacity-60 mb-4">Besoin d'aide ?</h2>
-        <h1 class="text-5xl sm:text-7xl font-black tracking-tighter mb-8 leading-none">Restons Connectés.</h1>
-        <div class="w-24 h-2 bg-white rounded-full mx-auto opacity-20"></div>
+<div class="bg-white relative overflow-hidden pt-24 pb-32">
+    <!-- Effets de lumière -->
+    <div class="absolute top-0 right-0 w-[600px] h-[600px] bg-[#006837]/5 rounded-full blur-[120px] -mr-48 -mt-24"></div>
+    
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+        <div class="inline-flex items-center gap-3 px-6 py-2 rounded-full bg-slate-50 text-slate-900 text-[10px] font-black uppercase tracking-[0.3em] mb-12 border border-slate-200 shadow-sm">
+            Contact & Assistance
+        </div>
+        <h1 class="text-6xl md:text-8xl font-black text-slate-900 tracking-tighter mb-8 leading-none">
+            Restons <span class="text-[#006837] italic font-serif">Connectés.</span>
+        </h1>
+        <p class="text-xl md:text-2xl text-slate-500 max-w-3xl mx-auto leading-relaxed font-medium italic">
+            Notre équipe est à votre écoute pour vous accompagner dans votre parcours académique.
+        </p>
     </div>
 </div>
 
