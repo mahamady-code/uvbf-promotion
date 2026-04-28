@@ -52,12 +52,11 @@
                 <div class="flex items-center justify-between pt-10 border-t border-slate-50 relative z-10">
                     <div class="flex flex-col">
                         <span class="text-[9px] font-black text-slate-400 uppercase tracking-widest">Mode</span>
-                        <span class="text-sm font-bold text-slate-900">100% Digital & Flexible</span>
+                        <span class="text-sm font-bold text-slate-900">100% Digital</span>
                     </div>
-                    <div class="flex flex-col text-right">
-                        <span class="text-[9px] font-black text-slate-400 uppercase tracking-widest">Niveau</span>
-                        <span class="text-sm font-bold text-[#006837]">Certification Reconnue</span>
-                    </div>
+                    <a href="{{ route('preinscriptions.create') }}" class="text-[10px] font-black text-[#006837] uppercase tracking-widest hover:underline decoration-2 underline-offset-8">
+                        S'inscrire &rsaquo;
+                    </a>
                 </div>
             </div>
             @empty

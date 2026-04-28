@@ -55,7 +55,8 @@
                             'public.formations' => 'Formations',
                             'public.enseignants' => 'Enseignants',
                             'public.actualites' => 'Actualités',
-                            'public.contact' => 'Contact'
+                            'public.contact' => 'Contact',
+                            'preinscriptions.create' => 'Pré-inscription'
                         ];
                     @endphp
                     @foreach($links as $route => $label)
