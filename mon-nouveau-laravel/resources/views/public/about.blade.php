@@ -52,18 +52,18 @@
             <div class="absolute top-0 right-0 -mt-20 -mr-20 w-64 h-64 bg-emerald-500/20 rounded-full blur-3xl"></div>
             <div class="relative z-10">
                 <h2 class="text-3xl font-bold mb-12 text-center italic opacity-80">"L'innovation au service du savoir"</h2>
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <div class="grid grid-cols-3 gap-4 sm:gap-12">
                     <div class="text-center">
-                        <div class="text-4xl font-black text-emerald-400 mb-2">100%</div>
-                        <div class="text-sm uppercase tracking-widest font-bold">Numérique</div>
+                        <div class="text-2xl sm:text-4xl font-black text-emerald-400 mb-2">100%</div>
+                        <div class="text-[10px] sm:text-sm uppercase tracking-widest font-bold">Numérique</div>
                     </div>
                     <div class="text-center">
-                        <div class="text-4xl font-black text-emerald-400 mb-2">Flexible</div>
-                        <div class="text-sm uppercase tracking-widest font-bold">Apprentissage</div>
+                        <div class="text-2xl sm:text-4xl font-black text-emerald-400 mb-2">Flexible</div>
+                        <div class="text-[10px] sm:text-sm uppercase tracking-widest font-bold">Apprentissage</div>
                     </div>
                     <div class="text-center">
-                        <div class="text-4xl font-black text-emerald-400 mb-2">Inclusif</div>
-                        <div class="text-sm uppercase tracking-widest font-bold">Accès pour tous</div>
+                        <div class="text-2xl sm:text-4xl font-black text-emerald-400 mb-2">Inclusif</div>
+                        <div class="text-[10px] sm:text-sm uppercase tracking-widest font-bold">Accès pour tous</div>
                     </div>
                 </div>
             </div>

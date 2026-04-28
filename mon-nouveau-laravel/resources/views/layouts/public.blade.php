@@ -66,7 +66,7 @@
     </main>
     <footer class="bg-slate-900 text-slate-400 py-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-12">
                 <!-- Colonne 1: Marque -->
                 <div class="col-span-1 md:col-span-1">
                     <div class="flex items-center gap-3 mb-6">
