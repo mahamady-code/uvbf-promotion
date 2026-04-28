@@ -6,7 +6,7 @@
     <div class="relative overflow-hidden pt-16 pb-20 lg:pt-24 lg:pb-28">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="lg:grid lg:grid-cols-12 lg:gap-8 items-center">
-                <div class="sm:text-center md:max-w-2xl md:mx-auto lg:col-span-6 lg:text-left">
+                <div class="sm:text-center md:max-w-2xl md:mx-auto lg:col-span-6 lg:text-left" data-aos="fade-right">
                     <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold mb-8 border border-emerald-100 shadow-sm">
                         <span class="relative flex h-3 w-3">
                           <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
@@ -35,7 +35,7 @@
                     </div>
                 </div>
                 
-                <div class="mt-12 relative sm:max-w-lg sm:mx-auto lg:mt-0 lg:max-w-none lg:mx-0 lg:col-span-6 lg:flex lg:items-center">
+                <div class="mt-12 relative sm:max-w-lg sm:mx-auto lg:mt-0 lg:max-w-none lg:mx-0 lg:col-span-6 lg:flex lg:items-center" data-aos="zoom-in" data-aos-delay="200">
                     <div class="relative mx-auto w-full rounded-2xl shadow-2xl lg:max-w-md overflow-hidden">
                         <!-- Image récupérée depuis Unsplash pour symboliser le code et l'informatique -->
                         <img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=1470&auto=format&fit=crop" alt="Programmation métier">
@@ -47,7 +47,7 @@
     <!-- Section Vidéo Promotionnelle -->
     <div class="bg-slate-50 py-16 sm:py-24">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-12">
+            <div class="text-center mb-12" data-aos="fade-up">
                 <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight sm:text-4xl">Découvrez l'Informatique en Action</h2>
                 <p class="mt-4 max-w-2xl mx-auto text-xl text-slate-500">Une vidéo inspirante sur le pouvoir du numérique et l'avenir de l'informatique au Burkina Faso.</p>
                 <a href="https://www.youtube.com/channel/UCKZY8DjkR6X9HC-Z7VOHErQ" target="_blank" class="inline-flex items-center mt-4 px-6 py-2 bg-uv-green-600 text-white rounded-full font-semibold hover:bg-uv-green-700 transition">
@@ -56,7 +56,7 @@
                 </a>
             </div>
             
-            <div class="max-w-4xl mx-auto">
+            <div class="max-w-4xl mx-auto" data-aos="fade-up" data-aos-delay="100">
                 <div class="relative pb-[56.25%] h-0 overflow-hidden rounded-2xl shadow-2xl">
                     <iframe 
                         class="absolute top-0 left-0 w-full h-full" 
@@ -82,7 +82,7 @@
             
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
                 <!-- Image 1 -->
-                <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-xl transition">
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-xl transition" data-aos="fade-up" data-aos-delay="100">
                     <img class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300" src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1471&auto=format&fit=crop" alt="Étudiants en cours">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
                     <div class="absolute bottom-4 left-4 text-white">
@@ -92,7 +92,7 @@
                 </div>
 
                 <!-- Image 2 -->
-                <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-xl transition">
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-xl transition" data-aos="fade-up" data-aos-delay="200">
                     <img class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300" src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?q=80&w=1470&auto=format&fit=crop" alt="Bibliothèque numérique">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
                     <div class="absolute bottom-4 left-4 text-white">
@@ -102,7 +102,7 @@
                 </div>
 
                 <!-- Image 3 -->
-                <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-xl transition">
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-xl transition" data-aos="fade-up" data-aos-delay="300">
                     <img class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300" src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?q=80&w=1470&auto=format&fit=crop" alt="Projets étudiants">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
                     <div class="absolute bottom-4 left-4 text-white">
@@ -112,7 +112,7 @@
                 </div>
 
                 <!-- Image 4 -->
-                <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-xl transition">
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-xl transition" data-aos="fade-up" data-aos-delay="400">
                     <img class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300" src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1470&auto=format&fit=crop" alt="Communauté étudiante">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
                     <div class="absolute bottom-4 left-4 text-white">
