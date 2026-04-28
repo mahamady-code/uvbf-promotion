@@ -42,18 +42,27 @@
         </div>
     </div>
 
-    <!-- 2. Menu de Navigation (Blanc) -->
-    <nav class="bg-white border-b border-slate-200 sticky top-0 z-50">
+    <!-- 2. Menu de Navigation Moderne -->
+    <nav class="bg-white/90 backdrop-blur-md border-b border-slate-100 sticky top-0 z-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-start h-16 overflow-x-auto no-scrollbar">
-                <div class="flex items-center space-x-8 whitespace-nowrap">
-                    <a href="{{ route('public.home') }}" class="text-[12px] font-black uppercase tracking-wider h-16 flex items-center border-b-4 {{ request()->routeIs('public.home') ? 'border-red-600 text-slate-900' : 'border-transparent text-slate-600 hover:text-[#006837]' }} transition-all">ACCUEIL</a>
-                    <a href="{{ route('public.about') }}" class="text-[12px] font-black uppercase tracking-wider h-16 flex items-center border-b-4 {{ request()->routeIs('public.about') ? 'border-red-600 text-slate-900' : 'border-transparent text-slate-600 hover:text-[#006837]' }} transition-all">NOTRE UNIVERSITÉ</a>
-                    <a href="{{ route('public.formations') }}" class="text-[12px] font-black uppercase tracking-wider h-16 flex items-center border-b-4 {{ request()->routeIs('public.formations') ? 'border-red-600 text-slate-900' : 'border-transparent text-slate-600 hover:text-[#006837]' }} transition-all">FORMATIONS / CERTIFICATIONS</a>
-                    <a href="{{ route('preinscriptions.create') }}" class="text-[12px] font-black uppercase tracking-wider h-16 flex items-center border-b-4 {{ request()->routeIs('preinscriptions.create') ? 'border-red-600 text-slate-900' : 'border-transparent text-slate-600 hover:text-[#006837]' }} transition-all">ORIENTATION / ADMISSION</a>
-                    <a href="{{ route('public.enseignants') }}" class="text-[12px] font-black uppercase tracking-wider h-16 flex items-center border-b-4 {{ request()->routeIs('public.enseignants') ? 'border-red-600 text-slate-900' : 'border-transparent text-slate-600 hover:text-[#006837]' }} transition-all">ESPACE ENSEIGNANT</a>
-                    <a href="{{ route('public.actualites') }}" class="text-[12px] font-black uppercase tracking-wider h-16 flex items-center border-b-4 {{ request()->routeIs('public.actualites') ? 'border-red-600 text-slate-900' : 'border-transparent text-slate-600 hover:text-[#006837]' }} transition-all">ACTUALITÉS</a>
-                    <a href="#" class="text-[12px] font-black uppercase tracking-wider h-16 flex items-center border-b-4 border-transparent text-slate-600 hover:text-[#006837] transition-all">FAQ</a>
+            <div class="flex justify-between items-center h-20">
+                <!-- Liens de Navigation -->
+                <div class="flex items-center space-x-2">
+                    <a href="{{ route('public.home') }}" class="px-4 py-2 rounded-xl {{ request()->routeIs('public.home') ? 'bg-[#006837]/10 text-[#006837] font-bold' : 'text-slate-600 hover:text-[#006837] font-semibold' }} transition-all text-[14px]">Accueil</a>
+                    <a href="{{ route('public.about') }}" class="px-4 py-2 rounded-xl {{ request()->routeIs('public.about') ? 'bg-[#006837]/10 text-[#006837] font-bold' : 'text-slate-600 hover:text-[#006837] font-semibold' }} transition-all text-[14px]">L'Université</a>
+                    <a href="{{ route('public.formations') }}" class="px-4 py-2 rounded-xl {{ request()->routeIs('public.formations') ? 'bg-[#006837]/10 text-[#006837] font-bold' : 'text-slate-600 hover:text-[#006837] font-semibold' }} transition-all text-[14px]">Formations</a>
+                    <a href="{{ route('public.enseignants') }}" class="px-4 py-2 rounded-xl {{ request()->routeIs('public.enseignants') ? 'bg-[#006837]/10 text-[#006837] font-bold' : 'text-slate-600 hover:text-[#006837] font-semibold' }} transition-all text-[14px]">Enseignants</a>
+                    <a href="{{ route('public.actualites') }}" class="px-4 py-2 rounded-xl {{ request()->routeIs('public.actualites') ? 'bg-[#006837]/10 text-[#006837] font-bold' : 'text-slate-600 hover:text-[#006837] font-semibold' }} transition-all text-[14px]">Actualités</a>
+                    <a href="{{ route('public.contact') }}" class="px-4 py-2 rounded-xl {{ request()->routeIs('public.contact') ? 'bg-[#006837]/10 text-[#006837] font-bold' : 'text-slate-600 hover:text-[#006837] font-semibold' }} transition-all text-[14px]">Contact</a>
+                </div>
+
+                <!-- Actions -->
+                <div class="flex items-center gap-8">
+                    <a href="{{ route('login') }}" class="text-slate-500 hover:text-[#006837] font-bold text-sm transition-colors">Connexion</a>
+                    <a href="{{ route('preinscriptions.create') }}" style="background-color: #006837;" class="text-white px-8 py-3.5 rounded-2xl font-bold text-sm hover:opacity-90 transition shadow-lg shadow-emerald-900/10 flex items-center gap-3 group">
+                        S'inscrire
+                        <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M9 5l7 7-7 7"></path></svg>
+                    </a>
                 </div>
             </div>
         </div>
