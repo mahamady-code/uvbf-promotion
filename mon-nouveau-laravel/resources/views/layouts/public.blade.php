@@ -59,21 +59,7 @@
                     </a>
                 </div>
 
-                <!-- Mobile Trigger -->
-                <button id="mobile-menu-btn" class="lg:hidden p-3 bg-slate-50 rounded-xl text-slate-600 focus:outline-none">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
-                </button>
             </div>
-        </div>
-
-        <!-- Menu Mobile -->
-        <div id="mobile-menu" class="hidden bg-white border-b border-slate-100 p-6 space-y-2 lg:!hidden">
-            <a href="{{ route('public.home') }}" class="block p-4 rounded-xl font-bold {{ request()->routeIs('public.home') ? 'bg-emerald-50 text-emerald-700' : 'text-slate-900' }}">Accueil</a>
-            <a href="{{ route('public.about') }}" class="block p-4 rounded-xl font-bold {{ request()->routeIs('public.about') ? 'bg-emerald-50 text-emerald-700' : 'text-slate-900' }}">L'Université</a>
-            <a href="{{ route('public.formations') }}" class="block p-4 rounded-xl font-bold {{ request()->routeIs('public.formations') ? 'bg-emerald-50 text-emerald-700' : 'text-slate-900' }}">Nos Formations</a>
-            <a href="{{ route('public.actualites') }}" class="block p-4 rounded-xl font-bold {{ request()->routeIs('public.actualites') ? 'bg-emerald-50 text-emerald-700' : 'text-slate-900' }}">Actualités</a>
-            <a href="{{ route('public.contact') }}" class="block p-4 rounded-xl font-bold {{ request()->routeIs('public.contact') ? 'bg-emerald-50 text-emerald-700' : 'text-slate-900' }}">Contact</a>
-            <a href="{{ route('preinscriptions.create') }}" class="block p-4 rounded-xl font-bold text-white bg-emerald-600 text-center shadow-lg">S'inscrire maintenant</a>
         </div>
     </nav>
 
