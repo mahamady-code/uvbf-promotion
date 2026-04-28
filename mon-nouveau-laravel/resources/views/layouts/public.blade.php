@@ -68,42 +68,85 @@
         @yield('content')
     </main>
 
-    <!-- Footer Stylisé -->
-    <footer class="bg-slate-900 text-slate-400 py-24">
+    <!-- Footer Officiel UVBF -->
+    <footer class="bg-slate-900 text-slate-400 py-16 border-t-8 border-[#008b38]">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-4 gap-16">
-                <div class="col-span-1 md:col-span-1">
-                    <img src="https://uv.bf/wp-content/uploads/2021/04/logo-uv-bf-300x129.png" class="h-12 w-auto brightness-0 invert mb-8" alt="Logo UVBF">
-                    <p class="text-sm leading-relaxed">
-                        L'Université Virtuelle du Burkina Faso forme les leaders de demain grâce à la puissance du numérique.
-                    </p>
+            <!-- Bandeau Valeurs Horizontal -->
+            <div class="flex flex-wrap justify-center gap-6 sm:gap-12 mb-16 pb-12 border-b border-slate-800 text-center">
+                <div class="group">
+                    <div class="text-[#008b38] font-black text-xs uppercase tracking-widest mb-1">NUMÉRIQUE</div>
+                    <div class="h-1 w-0 group-hover:w-full bg-[#008b38] transition-all mx-auto"></div>
                 </div>
-                <div>
-                    <h4 class="text-white font-bold mb-8 uppercase tracking-widest text-[10px]">Navigation</h4>
-                    <ul class="space-y-4 text-sm font-medium">
-                        <li><a href="{{ route('public.about') }}" class="hover:text-emerald-400 transition">Notre Université</a></li>
-                        <li><a href="{{ route('public.formations') }}" class="hover:text-emerald-400 transition">Nos Formations</a></li>
-                        <li><a href="{{ route('public.enseignants') }}" class="hover:text-emerald-400 transition">Corps Professoral</a></li>
-                        <li><a href="{{ route('public.actualites') }}" class="hover:text-emerald-400 transition">Actualités</a></li>
-                    </ul>
+                <div class="group">
+                    <div class="text-white font-black text-xs uppercase tracking-widest mb-1">Flexible</div>
+                    <div class="h-1 w-0 group-hover:w-full bg-white transition-all mx-auto"></div>
                 </div>
-                <div>
-                    <h4 class="text-white font-bold mb-8 uppercase tracking-widest text-[10px]">Admission</h4>
-                    <ul class="space-y-4 text-sm font-medium">
-                        <li><a href="{{ route('preinscriptions.create') }}" class="hover:text-emerald-400 transition">Pré-inscription</a></li>
-                        <li><a href="{{ route('public.debouches') }}" class="hover:text-emerald-400 transition">Débouchés</a></li>
-                        <li><a href="#" class="hover:text-emerald-400 transition">Aide & Support</a></li>
-                    </ul>
+                <div class="group">
+                    <div class="text-[#008b38] font-black text-xs uppercase tracking-widest mb-1">APPRENTISSAGE</div>
+                    <div class="h-1 w-0 group-hover:w-full bg-[#008b38] transition-all mx-auto"></div>
                 </div>
-                <div>
-                    <h4 class="text-white font-bold mb-8 uppercase tracking-widest text-[10px]">Nous contacter</h4>
-                    <p class="text-sm leading-relaxed mb-4">Ouagadougou, Burkina Faso</p>
-                    <p class="text-emerald-500 font-bold text-sm">contact@uvbf.bf</p>
-                    <p class="text-white font-bold text-sm mt-2">+(226) 02 20 31 31</p>
+                <div class="group">
+                    <div class="text-white font-black text-xs uppercase tracking-widest mb-1">Inclusif</div>
+                    <div class="h-1 w-0 group-hover:w-full bg-white transition-all mx-auto"></div>
+                </div>
+                <div class="group">
+                    <div class="text-[#008b38] font-black text-xs uppercase tracking-widest mb-1">ACCÈS POUR TOUS</div>
+                    <div class="h-1 w-0 group-hover:w-full bg-[#008b38] transition-all mx-auto"></div>
                 </div>
             </div>
-            <div class="mt-20 pt-10 border-t border-slate-800 text-center text-[10px] font-bold tracking-widest uppercase opacity-40">
-                &copy; {{ date('Y') }} Université Virtuelle du Burkina Faso (UVBF). Tous droits réservés.
+
+            <!-- Grille Principale Horizontale -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start mb-16">
+                <!-- Description UVBF -->
+                <div class="lg:col-span-4">
+                    <div class="text-white font-black text-2xl mb-6">UVBF</div>
+                    <p class="text-sm leading-relaxed max-w-sm">
+                        L'Université Virtuelle du Burkina Faso forme les futurs leaders de l'économie numérique africaine grâce à un enseignement flexible et de haute qualité.
+                    </p>
+                    <div class="mt-8 flex gap-4">
+                        <span class="text-xs font-bold text-slate-500">Ouagadougou, Burkina Faso</span>
+                        <span class="text-xs font-bold text-[#008b38]">contact@uvbf.bf</span>
+                    </div>
+                </div>
+
+                <!-- Liens Université -->
+                <div class="lg:col-span-2">
+                    <h4 class="text-white font-bold mb-6 text-sm">Université</h4>
+                    <ul class="space-y-3 text-[13px]">
+                        <li><a href="{{ route('public.about') }}" class="hover:text-[#008b38] transition">À Propos</a></li>
+                        <li><a href="{{ route('public.formations') }}" class="hover:text-[#008b38] transition">Formations</a></li>
+                        <li><a href="{{ route('public.enseignants') }}" class="hover:text-[#008b38] transition">Enseignants</a></li>
+                        <li><a href="{{ route('public.actualites') }}" class="hover:text-[#008b38] transition">Actualités</a></li>
+                    </ul>
+                </div>
+
+                <!-- Liens Admission -->
+                <div class="lg:col-span-3">
+                    <h4 class="text-white font-bold mb-6 text-sm">Admission</h4>
+                    <ul class="space-y-3 text-[13px] grid grid-cols-2 gap-x-4">
+                        <li><a href="{{ route('preinscriptions.create') }}" class="hover:text-[#008b38] transition">Pré-inscription</a></li>
+                        <li><a href="{{ route('public.debouches') }}" class="hover:text-[#008b38] transition">Débouchés</a></li>
+                        <li><a href="#" class="hover:text-[#008b38] transition">Aide & FAQ</a></li>
+                        <li><a href="#" class="hover:text-[#008b38] transition">Bourses d'études</a></li>
+                        <li><a href="{{ route('public.contact') }}" class="hover:text-[#008b38] transition">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter / Action -->
+                <div class="lg:col-span-3">
+                    <div class="bg-slate-800/50 p-6 rounded-2xl border border-slate-700">
+                        <div class="text-white font-bold text-xs mb-4 uppercase tracking-widest">Besoin d'aide ?</div>
+                        <p class="text-[11px] mb-4 italic">Nos conseillers vous accompagnent dans votre projet académique.</p>
+                        <a href="{{ route('public.contact') }}" class="block text-center py-3 bg-[#008b38] text-white rounded-xl font-bold text-xs hover:bg-[#006e2c] transition">Nous écrire</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Copyright Final -->
+            <div class="pt-10 border-t border-slate-800 text-center">
+                <p class="text-[10px] font-bold tracking-[0.3em] uppercase opacity-40">
+                    &copy; {{ date('Y') }} Université Virtuelle du Burkina Faso (UVBF). Excellence Numérique pour Tous.
+                </p>
             </div>
         </div>
     </footer>
