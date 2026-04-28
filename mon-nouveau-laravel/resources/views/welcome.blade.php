@@ -187,4 +187,58 @@
             </div>
         </div>
     </div>
+
+    <!-- Section Témoignages -->
+    <div class="bg-slate-50 py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-black text-slate-900 sm:text-4xl">Ils ont choisi l'UVBF</h2>
+                <p class="mt-4 text-xl text-slate-500">Découvrez les retours d'expérience de nos étudiants en Licence Informatique.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Témoignage 1 -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 hover:shadow-xl transition-all duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex items-center gap-4 mb-6">
+                        <img class="w-14 h-14 rounded-full object-cover" src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?q=80&w=1374&auto=format&fit=crop" alt="Étudiante UVBF">
+                        <div>
+                            <div class="font-bold text-slate-900">Aminata T.</div>
+                            <div class="text-sm text-emerald-600">Licence 2 SIA</div>
+                        </div>
+                    </div>
+                    <p class="text-slate-600 italic leading-relaxed">
+                        "Grâce à l'UVBF, j'ai pu continuer mes études tout en restant dans ma province. Les cours en ligne sont très bien structurés."
+                    </p>
+                </div>
+
+                <!-- Témoignage 2 -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 hover:shadow-xl transition-all duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex items-center gap-4 mb-6">
+                        <img class="w-14 h-14 rounded-full object-cover" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=1374&auto=format&fit=crop" alt="Étudiant UVBF">
+                        <div>
+                            <div class="font-bold text-slate-900">Moussa B.</div>
+                            <div class="text-sm text-emerald-600">Licence 3 Génie Logiciel</div>
+                        </div>
+                    </div>
+                    <p class="text-slate-600 italic leading-relaxed">
+                        "L'encadrement des professeurs est exceptionnel. On n'est jamais seul face à ses difficultés malgré la distance."
+                    </p>
+                </div>
+
+                <!-- Témoignage 3 -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 hover:shadow-xl transition-all duration-300" data-aos="fade-up" data-aos-delay="300">
+                    <div class="flex items-center gap-4 mb-6">
+                        <img class="w-14 h-14 rounded-full object-cover" src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?q=80&w=1374&auto=format&fit=crop" alt="Étudiant UVBF">
+                        <div>
+                            <div class="font-bold text-slate-900">Sébastien K.</div>
+                            <div class="text-sm text-emerald-600">Diplômé - Développeur Fullstack</div>
+                        </div>
+                    </div>
+                    <p class="text-slate-600 italic leading-relaxed">
+                        "J'ai trouvé un emploi en tant que développeur avant même la fin de ma licence. Le programme est très axé sur le marché du travail."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
 @endsection
