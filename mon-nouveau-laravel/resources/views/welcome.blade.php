@@ -4,44 +4,53 @@
 
 @section('content')
     <!-- Hero Section -->
-    <div class="relative overflow-hidden pt-16 pb-20 lg:pt-24 lg:pb-28">
+    <div class="bg-slate-50 relative overflow-hidden pt-12 pb-24 lg:pt-20 lg:pb-32">
+        <!-- Décorations de fond -->
+        <div class="absolute top-0 right-0 -mt-24 -mr-24 w-[600px] h-[600px] bg-[#006837]/5 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 -mb-24 -ml-24 w-96 h-96 bg-emerald-500/5 rounded-full blur-3xl"></div>
+
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="lg:grid lg:grid-cols-12 lg:gap-16 items-center">
-                <div class="sm:text-center md:max-w-2xl md:mx-auto lg:col-span-6 lg:text-left" data-aos="fade-right">
-                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#008b38]/10 text-[#008b38] text-xs font-bold mb-8 border border-[#008b38]/20 shadow-sm">
-                        <span class="relative flex h-3 w-3">
-                          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#008b38] opacity-75"></span>
-                          <span class="relative inline-flex rounded-full h-3 w-3 bg-[#008b38]"></span>
+                <div class="sm:text-center md:max-w-3xl md:mx-auto lg:col-span-7 lg:text-left" data-aos="fade-right">
+                    <div class="inline-flex items-center gap-2 px-5 py-2 rounded-2xl bg-white text-[#006837] text-[11px] font-black uppercase tracking-[0.2em] mb-10 shadow-sm border border-slate-200/60">
+                        <span class="relative flex h-2 w-2">
+                          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#006837] opacity-75"></span>
+                          <span class="relative inline-flex rounded-full h-2 w-2 bg-[#006837]"></span>
                         </span>
-                        CAMPAGNE D'INSCRIPTION 2026 • OUVERTE
+                        Inscriptions 2026 Ouvertes
                     </div>
                     
-                    <h1 class="text-6xl md:text-7xl font-black tracking-tighter text-slate-900 mb-6 leading-[0.95]">
-                        Devenez l'Architecte du <br/>
-                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#008b38] via-[#00a844] to-[#008b38]">Futur Numérique</span>
+                    <h1 class="text-6xl md:text-8xl font-black tracking-tighter text-slate-900 mb-8 leading-[0.9]">
+                        L'Excellence <br/>
+                        <span class="text-[#006837]">Numérique.</span>
                     </h1>
                     
-                    <p class="mt-6 text-lg text-slate-600 sm:text-xl lg:text-lg xl:text-xl mb-10 leading-relaxed max-w-xl">
-                        Maîtrisez les technologies de pointe à l'UVBF. Notre Licence en Sciences Informatiques vous propulse au cœur de l'innovation : IA, Cyber-sécurité et Développement de haut niveau.
+                    <p class="mt-8 text-xl text-slate-500 font-medium leading-relaxed max-w-2xl mb-12">
+                        Rejoignez l'élite technologique de l'UVBF. Une formation universitaire flexible, innovante et reconnue pour bâtir votre carrière internationale.
                     </p>
                     
-                    <div class="flex flex-col sm:flex-row gap-5 sm:justify-center lg:justify-start items-center">
-                        <a href="{{ route('preinscriptions.create') }}" style="background-color: #006837;" class="group w-full sm:w-auto px-8 py-4 rounded-2xl text-white font-bold hover:opacity-90 transition-all duration-300 shadow-xl shadow-emerald-900/20 flex justify-center items-center gap-4">
-                            <span class="text-sm uppercase tracking-wider">Postuler maintenant</span>
-                            <div class="w-8 h-8 bg-white/20 rounded-full flex items-center justify-center group-hover:rotate-12 transition-transform">
-                                <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    <div class="flex flex-col sm:flex-row gap-6 sm:justify-center lg:justify-start items-center">
+                        <a href="{{ route('preinscriptions.create') }}" style="background-color: #006837;" class="group w-full sm:w-auto px-10 py-5 rounded-[2rem] text-white font-black text-xs uppercase tracking-widest hover:scale-105 transition-all duration-500 shadow-2xl shadow-emerald-900/30 flex justify-center items-center gap-4">
+                            Postuler maintenant
+                            <div class="w-8 h-8 bg-white/20 rounded-full flex items-center justify-center group-hover:rotate-45 transition-transform">
+                                <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M14 5l7 7-7 7"></path></svg>
                             </div>
                         </a>
-                        <a href="{{ route('public.formations') }}" class="group w-full sm:w-auto px-8 py-4 rounded-2xl bg-white text-slate-900 font-bold border-2 border-slate-100 hover:border-[#006837] hover:text-[#006837] transition-all duration-300 flex justify-center items-center gap-2 shadow-sm hover:shadow-md">
-                            <span class="text-sm uppercase tracking-wider">Voir le cursus</span>
+                        <a href="{{ route('public.formations') }}" class="group w-full sm:w-auto px-10 py-5 rounded-[2rem] bg-white text-slate-900 font-black text-xs uppercase tracking-widest border border-slate-200 hover:border-[#006837] hover:text-[#006837] transition-all duration-500 flex justify-center items-center gap-2 shadow-xl shadow-slate-200/50">
+                            Voir le cursus
                         </a>
                     </div>
                 </div>
                 
-                <div class="mt-12 relative sm:max-w-lg sm:mx-auto lg:mt-0 lg:max-w-none lg:mx-0 lg:col-span-6 lg:flex lg:items-center" data-aos="zoom-in">
-                    <div class="relative mx-auto w-full rounded-[3rem] shadow-2xl overflow-hidden border-8 border-white">
-                        <img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=1470&auto=format&fit=crop" alt="Programmation métier">
-                        <div class="absolute inset-0 bg-gradient-to-tr from-[#008b38]/10 to-transparent"></div>
+                <div class="mt-16 lg:mt-0 lg:col-span-5 relative" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="relative mx-auto w-full rounded-[4rem] shadow-[0_50px_100px_-20px_rgba(0,0,0,0.25)] overflow-hidden border-[12px] border-white bg-white">
+                        <img class="w-full aspect-[4/5] object-cover" src="https://images.unsplash.com/photo-1531482615713-2afd69097998?q=80&w=1470&auto=format&fit=crop" alt="Innovation UVBF">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#006837]/20 to-transparent"></div>
+                    </div>
+                    <!-- Élément flottant -->
+                    <div class="absolute -bottom-8 -left-8 bg-white p-6 rounded-3xl shadow-2xl border border-slate-100 hidden md:block animate-bounce" style="animation-duration: 3s;">
+                        <div class="text-[10px] font-black uppercase tracking-widest text-[#006837] mb-1">Taux d'insertion</div>
+                        <div class="text-3xl font-black text-slate-900 leading-none">92%</div>
                     </div>
                 </div>
             </div>
