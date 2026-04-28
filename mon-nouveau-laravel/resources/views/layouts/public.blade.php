@@ -14,40 +14,36 @@
     </style>
 </head>
 <body class="antialiased bg-white text-slate-900 selection:bg-[#006837] selection:text-white">
-    <!-- 1. Barre Institutionnelle UVBF (Style Prestige) -->
-    <div style="background-color: #006837;" class="py-4 text-white relative z-[60]">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
-            <div class="flex items-center gap-12">
-                <!-- Logo & Identité -->
-                <div class="flex items-center gap-5">
-                    <div class="bg-white p-2 rounded-xl shadow-xl">
-                        <img src="{{ asset('image/logo.png') }}" class="h-14 w-auto" alt="Logo UVBF">
-                    </div>
-                    <div class="flex flex-col">
-                        <span class="text-2xl font-black tracking-tighter leading-none">UV-BF</span>
-                        <span class="text-[9px] font-black uppercase tracking-[0.2em] opacity-70">Burkina Faso</span>
-                    </div>
+    <!-- 1. Barre Verte Officielle (Rétablie selon l'image) -->
+    <div style="background-color: #006837;" class="py-6 text-white border-b-4 border-[#004a26] relative z-[60]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-8">
+            <!-- Logo et Slogan -->
+            <div class="flex items-center gap-6">
+                <div class="bg-white p-2 rounded shadow-sm">
+                    <img src="{{ asset('image/logo.png') }}" class="h-16 w-auto" alt="Logo UVBF">
                 </div>
-                
-                <!-- Slogan (Desktop) -->
-                <div class="hidden lg:block h-8 w-px bg-white/20 mx-2"></div>
-                <p class="hidden lg:block text-[11px] font-black uppercase tracking-widest opacity-60">L'excellence numérique pour tous</p>
+                <div class="flex flex-col">
+                    <span class="text-3xl font-bold tracking-tight">UV-BF</span>
+                    <span class="text-sm font-medium opacity-90">Une formation universitaire de qualité pour tous !</span>
+                </div>
             </div>
 
-            <!-- Liens d'accès rapides -->
-            <div class="flex items-center gap-8">
-                <a href="mailto:info@uv.bf" class="hidden md:flex items-center gap-2 text-[10px] font-black uppercase tracking-widest hover:text-yellow-400 transition-colors">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
-                    info@uv.bf
-                </a>
-                <div class="h-4 w-px bg-white/20"></div>
-                <span class="text-[10px] font-black uppercase tracking-widest text-yellow-400">+(226) 02 20 31 31</span>
+            <!-- Contacts Rapides -->
+            <div class="flex items-center gap-12 text-[11px] font-bold">
+                <div class="flex flex-col">
+                    <span class="uppercase opacity-80 mb-1">Téléphone</span>
+                    <span class="text-sm text-yellow-400 leading-none tracking-tight">(+226) 02 20 31 31 / (+226) 50 54 35 35</span>
+                </div>
+                <div class="flex flex-col">
+                    <span class="uppercase opacity-80 mb-1">E-mail</span>
+                    <span class="text-sm text-yellow-400 leading-none tracking-tight">info@uv.bf</span>
+                </div>
             </div>
         </div>
     </div>
 
-    <!-- 2. Menu de Navigation Prestige (Sticky) -->
-    <nav class="bg-white/95 backdrop-blur-md border-b border-slate-100 sticky top-0 z-50">
+    <!-- 2. Menu de Navigation (Style Épuré sans bouton) -->
+    <nav class="bg-slate-50/95 backdrop-blur-md border-b border-slate-200/60 sticky top-0 z-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20">
                 <!-- Liens de Navigation -->
@@ -55,46 +51,41 @@
                     @php
                         $links = [
                             'public.home' => 'Accueil',
-                            'public.about' => 'L\'Institution',
+                            'public.about' => 'L\'Université',
                             'public.formations' => 'Formations',
-                            'public.enseignants' => 'Faculté',
-                            'public.actualites' => 'Journal',
+                            'public.enseignants' => 'Enseignants',
+                            'public.actualites' => 'Actualités',
                             'public.contact' => 'Contact'
                         ];
                     @endphp
                     @foreach($links as $route => $label)
-                    <a href="{{ route($route) }}" class="relative group px-5 py-2 text-[12px] font-black uppercase tracking-[0.15em] {{ request()->routeIs($route) ? 'text-[#006837]' : 'text-slate-500 hover:text-slate-900' }} transition-colors">
+                    <a href="{{ route($route) }}" class="px-4 py-2.5 rounded-xl {{ request()->routeIs($route) ? 'bg-[#006837] text-white font-bold shadow-lg shadow-emerald-900/20' : 'text-slate-600 hover:bg-slate-200/50 hover:text-[#006837] font-semibold' }} transition-all text-[13px]">
                         {{ $label }}
-                        <span class="absolute bottom-0 left-5 right-5 h-0.5 bg-[#006837] transform {{ request()->routeIs($route) ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100' }} transition-transform duration-500"></span>
                     </a>
                     @endforeach
                 </div>
 
-                <!-- Actions (Desktop Discret) -->
+                <!-- Actions Discrètes -->
                 <div class="hidden lg:flex items-center">
-                    <div class="h-8 w-[1px] bg-slate-100 mx-6"></div>
-                    <div class="flex flex-col text-right">
-                        <span class="text-[9px] font-black uppercase tracking-[0.2em] text-slate-400">Portail Officiel</span>
-                        <span class="text-[10px] font-black text-[#006837]">2026 • Session Ouverte</span>
-                    </div>
+                    <div class="h-8 w-[1px] bg-slate-200 mx-6"></div>
+                    <span class="text-[10px] font-black uppercase tracking-widest text-slate-400">Portail Officiel</span>
                 </div>
 
                 <!-- Bouton Menu Mobile -->
                 <div class="md:hidden flex items-center">
-                    <button id="mobile-menu-btn" class="p-3 rounded-2xl bg-slate-50 text-slate-900 border border-slate-100 shadow-sm">
-                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                    <button id="mobile-menu-btn" class="p-2 rounded-xl bg-slate-200/50 text-[#006837]">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
                     </button>
                 </div>
             </div>
         </div>
 
         <!-- Menu Mobile Drawer -->
-        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 py-6">
-            <div class="px-6 space-y-4">
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 py-4">
+            <div class="px-4 space-y-1">
                 @foreach($links as $route => $label)
-                <a href="{{ route($route) }}" class="block text-sm font-black uppercase tracking-widest {{ request()->routeIs($route) ? 'text-[#006837]' : 'text-slate-500' }}">{{ $label }}</a>
+                <a href="{{ route($route) }}" class="block px-4 py-3 rounded-xl font-bold text-slate-700 hover:bg-slate-50">{{ $label }}</a>
                 @endforeach
-                <a href="{{ route('preinscriptions.create') }}" class="block text-center py-4 bg-[#006837] text-white rounded-2xl font-black text-[10px] uppercase tracking-widest mt-8">Candidature</a>
             </div>
         </div>
     </nav>
