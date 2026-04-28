@@ -44,6 +44,31 @@
                 </div>
             </div>
         </div>
+
+    <!-- Section Chiffres Clés -->
+    <div class="bg-white py-12 border-y border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-4xl font-black text-slate-900 mb-1">5000+</div>
+                    <div class="text-sm font-bold text-emerald-600 uppercase tracking-widest">Étudiants</div>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-4xl font-black text-slate-900 mb-1">50+</div>
+                    <div class="text-sm font-bold text-emerald-600 uppercase tracking-widest">Experts</div>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-4xl font-black text-slate-900 mb-1">100%</div>
+                    <div class="text-sm font-bold text-emerald-600 uppercase tracking-widest">En Ligne</div>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="400">
+                    <div class="text-4xl font-black text-slate-900 mb-1">24/7</div>
+                    <div class="text-sm font-bold text-emerald-600 uppercase tracking-widest">Support</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <!-- Section Vidéo Promotionnelle -->
     <div class="bg-slate-50 py-16 sm:py-24">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
