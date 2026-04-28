@@ -96,49 +96,53 @@
             </div>
 
             <!-- Grille Principale Horizontale -->
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start mb-16">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 items-start mb-16">
                 <!-- Description UVBF -->
-                <div class="lg:col-span-4">
-                    <div class="text-white font-black text-2xl mb-6">UVBF</div>
-                    <p class="text-sm leading-relaxed max-w-sm">
+                <div class="space-y-6">
+                    <img src="https://uv.bf/wp-content/uploads/2021/04/logo-uv-bf-300x129.png" class="h-16 w-auto brightness-0 invert" alt="Logo UVBF">
+                    <div class="text-white font-black text-3xl">UVBF</div>
+                    <p class="text-[13px] leading-relaxed text-slate-300">
                         L'Université Virtuelle du Burkina Faso forme les futurs leaders de l'économie numérique africaine grâce à un enseignement flexible et de haute qualité.
                     </p>
-                    <div class="mt-8 flex gap-4">
-                        <span class="text-xs font-bold text-slate-500">Ouagadougou, Burkina Faso</span>
-                        <span class="text-xs font-bold text-[#008b38]">contact@uvbf.bf</span>
+                    <div class="flex flex-col gap-2 text-[11px] font-bold">
+                        <span class="text-slate-500 uppercase tracking-widest">Ouagadougou, Burkina Faso</span>
+                        <span class="text-[#008b38]">contact@uvbf.bf</span>
                     </div>
                 </div>
 
                 <!-- Liens Université -->
-                <div class="lg:col-span-2">
-                    <h4 class="text-white font-bold mb-6 text-sm">Université</h4>
-                    <ul class="space-y-3 text-[13px]">
-                        <li><a href="{{ route('public.about') }}" class="hover:text-[#008b38] transition">À Propos</a></li>
-                        <li><a href="{{ route('public.formations') }}" class="hover:text-[#008b38] transition">Formations</a></li>
-                        <li><a href="{{ route('public.enseignants') }}" class="hover:text-[#008b38] transition">Enseignants</a></li>
-                        <li><a href="{{ route('public.actualites') }}" class="hover:text-[#008b38] transition">Actualités</a></li>
+                <div>
+                    <h4 class="text-white font-black mb-8 text-sm uppercase tracking-widest">Université</h4>
+                    <ul class="space-y-4 text-[13px]">
+                        <li><a href="{{ route('public.about') }}" class="hover:text-[#008b38] transition-colors flex items-center gap-2"><span>&rsaquo;</span> À Propos</a></li>
+                        <li><a href="{{ route('public.formations') }}" class="hover:text-[#008b38] transition-colors flex items-center gap-2"><span>&rsaquo;</span> Formations</a></li>
+                        <li><a href="{{ route('public.enseignants') }}" class="hover:text-[#008b38] transition-colors flex items-center gap-2"><span>&rsaquo;</span> Enseignants</a></li>
+                        <li><a href="{{ route('public.actualites') }}" class="hover:text-[#008b38] transition-colors flex items-center gap-2"><span>&rsaquo;</span> Actualités</a></li>
                     </ul>
                 </div>
 
                 <!-- Liens Admission -->
-                <div class="lg:col-span-3">
-                    <h4 class="text-white font-bold mb-6 text-sm">Admission</h4>
-                    <ul class="space-y-3 text-[13px] grid grid-cols-2 gap-x-4">
-                        <li><a href="{{ route('preinscriptions.create') }}" class="hover:text-[#008b38] transition">Pré-inscription</a></li>
-                        <li><a href="{{ route('public.debouches') }}" class="hover:text-[#008b38] transition">Débouchés</a></li>
-                        <li><a href="#" class="hover:text-[#008b38] transition">Aide & FAQ</a></li>
-                        <li><a href="#" class="hover:text-[#008b38] transition">Bourses d'études</a></li>
-                        <li><a href="{{ route('public.contact') }}" class="hover:text-[#008b38] transition">Contact</a></li>
+                <div>
+                    <h4 class="text-white font-black mb-8 text-sm uppercase tracking-widest">Admission</h4>
+                    <ul class="space-y-4 text-[13px]">
+                        <li><a href="{{ route('preinscriptions.create') }}" class="hover:text-[#008b38] transition-colors flex items-center gap-2"><span>&rsaquo;</span> Pré-inscription</a></li>
+                        <li><a href="{{ route('public.debouches') }}" class="hover:text-[#008b38] transition-colors flex items-center gap-2"><span>&rsaquo;</span> Débouchés</a></li>
+                        <li><a href="#" class="hover:text-[#008b38] transition-colors flex items-center gap-2"><span>&rsaquo;</span> Aide & FAQ</a></li>
+                        <li><a href="#" class="hover:text-[#008b38] transition-colors flex items-center gap-2"><span>&rsaquo;</span> Bourses d'études</a></li>
+                        <li><a href="{{ route('public.contact') }}" class="hover:text-[#008b38] transition-colors flex items-center gap-2"><span>&rsaquo;</span> Contact</a></li>
                     </ul>
                 </div>
 
-                <!-- Newsletter / Action -->
-                <div class="lg:col-span-3">
-                    <div class="bg-slate-800/50 p-6 rounded-2xl border border-slate-700">
-                        <div class="text-white font-bold text-xs mb-4 uppercase tracking-widest">Besoin d'aide ?</div>
-                        <p class="text-[11px] mb-4 italic">Nos conseillers vous accompagnent dans votre projet académique.</p>
-                        <a href="{{ route('public.contact') }}" class="block text-center py-3 bg-[#008b38] text-white rounded-xl font-bold text-xs hover:bg-[#006e2c] transition">Nous écrire</a>
-                    </div>
+                <!-- Besoin d'aide -->
+                <div class="bg-slate-800/40 p-8 rounded-[2.5rem] border border-slate-700/50">
+                    <h4 class="text-white font-black mb-4 text-xs uppercase tracking-[0.2em]">Besoin d'aide ?</h4>
+                    <p class="text-[12px] text-slate-400 mb-8 leading-relaxed italic">
+                        Nos conseillers vous accompagnent dans votre projet académique.
+                    </p>
+                    <a href="{{ route('public.contact') }}" class="inline-flex items-center justify-center w-full py-4 bg-[#008b38] text-white rounded-2xl font-bold text-xs hover:bg-[#006e2c] transition-all shadow-lg shadow-emerald-900/20 group">
+                        Nous écrire
+                        <svg class="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7"></path></svg>
+                    </a>
                 </div>
             </div>
 
