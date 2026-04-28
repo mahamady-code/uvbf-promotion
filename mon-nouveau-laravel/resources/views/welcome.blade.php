@@ -25,12 +25,13 @@
                     </p>
                     
                     <div class="flex flex-col sm:flex-row gap-5 sm:justify-center lg:justify-start">
-                        <a href="{{ route('preinscriptions.create') }}" class="group w-full sm:w-auto px-10 py-5 rounded-2xl bg-slate-900 text-white font-bold hover:bg-slate-800 transition-all duration-300 shadow-2xl hover:shadow-emerald-500/20 flex justify-center items-center gap-3">
+                        <a href="{{ route('preinscriptions.create') }}" class="group w-full sm:w-auto px-10 py-5 rounded-2xl bg-emerald-600 text-white font-bold hover:bg-emerald-500 transition-all duration-300 shadow-[0_20px_50px_rgba(16,185,129,0.3)] flex justify-center items-center gap-3">
                             Postuler maintenant
-                            <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                            <svg class="w-6 h-6 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
                         </a>
-                        <a href="{{ route('public.formations') }}" class="w-full sm:w-auto px-10 py-5 rounded-2xl bg-white text-slate-700 font-bold border-2 border-slate-100 hover:border-emerald-200 hover:bg-emerald-50/30 transition-all flex justify-center items-center gap-2">
+                        <a href="{{ route('public.formations') }}" class="group w-full sm:w-auto px-10 py-5 rounded-2xl bg-white text-slate-900 font-bold border-2 border-slate-200 hover:border-slate-900 transition-all duration-300 flex justify-center items-center gap-2">
                             Explorer le cursus
+                            <svg class="w-5 h-5 text-slate-400 group-hover:text-slate-900 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
                         </a>
                     </div>
                 </div>
