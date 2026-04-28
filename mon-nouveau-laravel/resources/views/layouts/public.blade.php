@@ -30,12 +30,11 @@
                 </a>
                 
                 <!-- Menu Bureau -->
-                <div class="hidden lg:flex items-center space-x-8">
-                    <a href="{{ route('public.home') }}" class="text-slate-600 hover:text-emerald-600 font-semibold text-[15px] transition-colors duration-300">Accueil</a>
-                    <a href="{{ route('public.about') }}" class="text-slate-600 hover:text-emerald-600 font-semibold text-[15px] transition-colors duration-300">L'UVBF</a>
-                    <a href="{{ route('public.formations') }}" class="text-slate-600 hover:text-emerald-600 font-semibold text-[15px] transition-colors duration-300">Formations</a>
-                    <a href="{{ route('preinscriptions.create') }}" class="text-slate-600 hover:text-emerald-600 font-semibold text-[15px] transition-colors duration-300">Inscription</a>
-                    <a href="{{ route('public.actualites') }}" class="text-slate-600 hover:text-emerald-600 font-semibold text-[15px] transition-colors duration-300">Actualités</a>
+                <div class="hidden lg:flex items-center space-x-10">
+                    <a href="{{ route('public.home') }}" class="{{ request()->routeIs('public.home') ? 'text-emerald-600 border-b-2 border-emerald-600' : 'text-slate-600 hover:text-emerald-600' }} font-bold text-[14px] py-1 transition-all duration-300">Accueil</a>
+                    <a href="{{ route('public.about') }}" class="{{ request()->routeIs('public.about') ? 'text-emerald-600 border-b-2 border-emerald-600' : 'text-slate-600 hover:text-emerald-600' }} font-bold text-[14px] py-1 transition-all duration-300">L'UVBF</a>
+                    <a href="{{ route('public.formations') }}" class="{{ request()->routeIs('public.formations') ? 'text-emerald-600 border-b-2 border-emerald-600' : 'text-slate-600 hover:text-emerald-600' }} font-bold text-[14px] py-1 transition-all duration-300">Formations</a>
+                    <a href="{{ route('public.actualites') }}" class="{{ request()->routeIs('public.actualites') ? 'text-emerald-600 border-b-2 border-emerald-600' : 'text-slate-600 hover:text-emerald-600' }} font-bold text-[14px] py-1 transition-all duration-300">Actualités</a>
                 </div>
 
                 <!-- Actions -->
