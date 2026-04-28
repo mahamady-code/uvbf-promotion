@@ -51,8 +51,9 @@
                     <a href="{{ route('public.contact') }}" class="px-4 py-2 rounded-full {{ request()->routeIs('public.contact') ? 'bg-emerald-50 text-emerald-700 font-bold' : 'text-slate-600 hover:text-emerald-600 font-semibold' }} transition-all text-[14px]">Contact</a>
                 </div>
 
-                <!-- Bouton Action -->
-                <div class="hidden md:block">
+                <!-- Actions -->
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="{{ route('login') }}" class="text-slate-500 hover:text-emerald-600 font-bold text-sm transition-colors">Connexion</a>
                     <a href="{{ route('preinscriptions.create') }}" class="bg-emerald-600 text-white px-8 py-4 rounded-2xl font-bold text-sm hover:bg-emerald-700 transition shadow-xl shadow-emerald-100 flex items-center gap-3 group">
                         S'inscrire
                         <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7"></path></svg>
