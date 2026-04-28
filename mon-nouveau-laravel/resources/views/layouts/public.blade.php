@@ -26,7 +26,7 @@
                     INFO@UV.BF
                 </span>
             </div>
-            <div class="hidden sm:block opacity-70">REPUBLIQUE DU BURKINA FASO</div>
+            <div class="hidden sm:block opacity-70 uppercase tracking-tighter">République du Burkina Faso</div>
         </div>
     </div>
 
@@ -43,10 +43,12 @@
                 
                 <!-- Menu Principal -->
                 <div class="hidden lg:flex items-center space-x-1">
-                    <a href="{{ route('public.home') }}" class="px-5 py-2 rounded-full {{ request()->routeIs('public.home') ? 'bg-emerald-50 text-emerald-700 font-bold' : 'text-slate-600 hover:text-emerald-600 font-semibold' }} transition-all text-[15px]">Accueil</a>
-                    <a href="{{ route('public.about') }}" class="px-5 py-2 rounded-full {{ request()->routeIs('public.about') ? 'bg-emerald-50 text-emerald-700 font-bold' : 'text-slate-600 hover:text-emerald-600 font-semibold' }} transition-all text-[15px]">L'Université</a>
-                    <a href="{{ route('public.formations') }}" class="px-5 py-2 rounded-full {{ request()->routeIs('public.formations') ? 'bg-emerald-50 text-emerald-700 font-bold' : 'text-slate-600 hover:text-emerald-600 font-semibold' }} transition-all text-[15px]">Nos Formations</a>
-                    <a href="{{ route('public.actualites') }}" class="px-5 py-2 rounded-full {{ request()->routeIs('public.actualites') ? 'bg-emerald-50 text-emerald-700 font-bold' : 'text-slate-600 hover:text-emerald-600 font-semibold' }} transition-all text-[15px]">Actualités</a>
+                    <a href="{{ route('public.home') }}" class="px-4 py-2 rounded-full {{ request()->routeIs('public.home') ? 'bg-emerald-50 text-emerald-700 font-bold' : 'text-slate-600 hover:text-emerald-600 font-semibold' }} transition-all text-[14px]">Accueil</a>
+                    <a href="{{ route('public.about') }}" class="px-4 py-2 rounded-full {{ request()->routeIs('public.about') ? 'bg-emerald-50 text-emerald-700 font-bold' : 'text-slate-600 hover:text-emerald-600 font-semibold' }} transition-all text-[14px]">L'Université</a>
+                    <a href="{{ route('public.formations') }}" class="px-4 py-2 rounded-full {{ request()->routeIs('public.formations') ? 'bg-emerald-50 text-emerald-700 font-bold' : 'text-slate-600 hover:text-emerald-600 font-semibold' }} transition-all text-[14px]">Formations</a>
+                    <a href="{{ route('public.enseignants') }}" class="px-4 py-2 rounded-full {{ request()->routeIs('public.enseignants') ? 'bg-emerald-50 text-emerald-700 font-bold' : 'text-slate-600 hover:text-emerald-600 font-semibold' }} transition-all text-[14px]">Enseignants</a>
+                    <a href="{{ route('public.actualites') }}" class="px-4 py-2 rounded-full {{ request()->routeIs('public.actualites') ? 'bg-emerald-50 text-emerald-700 font-bold' : 'text-slate-600 hover:text-emerald-600 font-semibold' }} transition-all text-[14px]">Actualités</a>
+                    <a href="{{ route('public.contact') }}" class="px-4 py-2 rounded-full {{ request()->routeIs('public.contact') ? 'bg-emerald-50 text-emerald-700 font-bold' : 'text-slate-600 hover:text-emerald-600 font-semibold' }} transition-all text-[14px]">Contact</a>
                 </div>
 
                 <!-- Bouton Action -->
@@ -65,10 +67,12 @@
         </div>
 
         <!-- Menu Mobile -->
-        <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-slate-100 p-6 space-y-4">
-            <a href="{{ route('public.home') }}" class="block p-4 rounded-xl font-bold text-slate-900 bg-slate-50">Accueil</a>
-            <a href="{{ route('public.about') }}" class="block p-4 rounded-xl font-bold text-slate-600">L'Université</a>
-            <a href="{{ route('public.formations') }}" class="block p-4 rounded-xl font-bold text-slate-600">Nos Formations</a>
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-slate-100 p-6 space-y-2">
+            <a href="{{ route('public.home') }}" class="block p-4 rounded-xl font-bold {{ request()->routeIs('public.home') ? 'bg-emerald-50 text-emerald-700' : 'text-slate-900' }}">Accueil</a>
+            <a href="{{ route('public.about') }}" class="block p-4 rounded-xl font-bold {{ request()->routeIs('public.about') ? 'bg-emerald-50 text-emerald-700' : 'text-slate-900' }}">L'Université</a>
+            <a href="{{ route('public.formations') }}" class="block p-4 rounded-xl font-bold {{ request()->routeIs('public.formations') ? 'bg-emerald-50 text-emerald-700' : 'text-slate-900' }}">Nos Formations</a>
+            <a href="{{ route('public.actualites') }}" class="block p-4 rounded-xl font-bold {{ request()->routeIs('public.actualites') ? 'bg-emerald-50 text-emerald-700' : 'text-slate-900' }}">Actualités</a>
+            <a href="{{ route('public.contact') }}" class="block p-4 rounded-xl font-bold {{ request()->routeIs('public.contact') ? 'bg-emerald-50 text-emerald-700' : 'text-slate-900' }}">Contact</a>
             <a href="{{ route('preinscriptions.create') }}" class="block p-4 rounded-xl font-bold text-white bg-emerald-600 text-center shadow-lg">S'inscrire maintenant</a>
         </div>
     </nav>
@@ -84,31 +88,35 @@
                 <div class="col-span-1 md:col-span-1">
                     <img src="https://uv.bf/wp-content/uploads/2021/04/logo-uv-bf-300x129.png" class="h-12 w-auto brightness-0 invert mb-8" alt="Logo UVBF">
                     <p class="text-sm leading-relaxed">
-                        L'UVBF forme les leaders de demain grâce à la puissance du numérique.
+                        L'Université Virtuelle du Burkina Faso forme les leaders de demain grâce à la puissance du numérique.
                     </p>
                 </div>
                 <div>
-                    <h4 class="text-white font-bold mb-8 uppercase tracking-widest text-xs">Navigation</h4>
+                    <h4 class="text-white font-bold mb-8 uppercase tracking-widest text-[10px]">Navigation</h4>
                     <ul class="space-y-4 text-sm font-medium">
                         <li><a href="{{ route('public.about') }}" class="hover:text-emerald-400 transition">Notre Université</a></li>
                         <li><a href="{{ route('public.formations') }}" class="hover:text-emerald-400 transition">Nos Formations</a></li>
+                        <li><a href="{{ route('public.enseignants') }}" class="hover:text-emerald-400 transition">Corps Professoral</a></li>
                         <li><a href="{{ route('public.actualites') }}" class="hover:text-emerald-400 transition">Actualités</a></li>
                     </ul>
                 </div>
                 <div>
-                    <h4 class="text-white font-bold mb-8 uppercase tracking-widest text-xs">Admission</h4>
+                    <h4 class="text-white font-bold mb-8 uppercase tracking-widest text-[10px]">Admission</h4>
                     <ul class="space-y-4 text-sm font-medium">
                         <li><a href="{{ route('preinscriptions.create') }}" class="hover:text-emerald-400 transition">Pré-inscription</a></li>
+                        <li><a href="{{ route('public.debouches') }}" class="hover:text-emerald-400 transition">Débouchés</a></li>
                         <li><a href="#" class="hover:text-emerald-400 transition">Aide & Support</a></li>
                     </ul>
                 </div>
                 <div>
-                    <h4 class="text-white font-bold mb-8 uppercase tracking-widest text-xs">Nous contacter</h4>
-                    <p class="text-sm italic leading-relaxed">Ouagadougou, BF<br>contact@uvbf.bf</p>
+                    <h4 class="text-white font-bold mb-8 uppercase tracking-widest text-[10px]">Nous contacter</h4>
+                    <p class="text-sm leading-relaxed mb-4">Ouagadougou, Burkina Faso</p>
+                    <p class="text-emerald-500 font-bold text-sm">contact@uvbf.bf</p>
+                    <p class="text-white font-bold text-sm mt-2">+(226) 02 20 31 31</p>
                 </div>
             </div>
-            <div class="mt-20 pt-10 border-t border-slate-800 text-center text-[11px] font-bold tracking-widest uppercase opacity-50">
-                &copy; {{ date('Y') }} Université Virtuelle du Burkina Faso.
+            <div class="mt-20 pt-10 border-t border-slate-800 text-center text-[10px] font-bold tracking-widest uppercase opacity-40">
+                &copy; {{ date('Y') }} Université Virtuelle du Burkina Faso (UVBF). Tous droits réservés.
             </div>
         </div>
     </footer>
