@@ -36,25 +36,25 @@
             <div class="flex justify-between items-center h-24">
                 <!-- Logo -->
                 <a href="{{ route('public.home') }}" class="flex items-center gap-4 group">
-                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0Nn9p9l_3Zz_4Zz_4Zz_4Zz_4Zz_4Zz_4Zz_4Z" class="h-14 w-auto transition-transform group-hover:scale-105" alt="Logo UVBF Officiel" onerror="this.src='https://uv.bf/wp-content/uploads/2021/04/logo-uv-bf-300x129.png'">
+                    <img src="https://uv.bf/wp-content/uploads/2021/04/logo-uv-bf-300x129.png" class="h-14 w-auto transition-transform group-hover:scale-105" alt="UVBF Logo">
                     <div class="h-10 w-px bg-slate-200 hidden md:block"></div>
                     <span class="text-2xl font-extrabold tracking-tight text-slate-900 hidden md:block">UVBF</span>
                 </a>
                 
                 <!-- Menu Principal -->
                 <div class="hidden lg:flex items-center space-x-1">
-                    <a href="{{ route('public.home') }}" class="px-4 py-2 rounded-full {{ request()->routeIs('public.home') ? 'bg-emerald-50 text-emerald-800 font-bold' : 'text-slate-600 hover:text-emerald-700 font-semibold' }} transition-all text-[14px]">Accueil</a>
-                    <a href="{{ route('public.about') }}" class="px-4 py-2 rounded-full {{ request()->routeIs('public.about') ? 'bg-emerald-50 text-emerald-800 font-bold' : 'text-slate-600 hover:text-emerald-700 font-semibold' }} transition-all text-[14px]">L'Université</a>
-                    <a href="{{ route('public.formations') }}" class="px-4 py-2 rounded-full {{ request()->routeIs('public.formations') ? 'bg-emerald-50 text-emerald-800 font-bold' : 'text-slate-600 hover:text-emerald-700 font-semibold' }} transition-all text-[14px]">Formations</a>
-                    <a href="{{ route('public.enseignants') }}" class="px-4 py-2 rounded-full {{ request()->routeIs('public.enseignants') ? 'bg-emerald-50 text-emerald-800 font-bold' : 'text-slate-600 hover:text-emerald-700 font-semibold' }} transition-all text-[14px]">Enseignants</a>
+                    <a href="{{ route('public.home') }}" class="px-4 py-2 rounded-full {{ request()->routeIs('public.home') ? 'bg-emerald-50 text-emerald-700 font-bold' : 'text-slate-600 hover:text-emerald-600 font-semibold' }} transition-all text-[14px]">Accueil</a>
+                    <a href="{{ route('public.about') }}" class="px-4 py-2 rounded-full {{ request()->routeIs('public.about') ? 'bg-emerald-50 text-emerald-700 font-bold' : 'text-slate-600 hover:text-emerald-600 font-semibold' }} transition-all text-[14px]">L'Université</a>
+                    <a href="{{ route('public.formations') }}" class="px-4 py-2 rounded-full {{ request()->routeIs('public.formations') ? 'bg-emerald-50 text-emerald-700 font-bold' : 'text-slate-600 hover:text-emerald-600 font-semibold' }} transition-all text-[14px]">Formations</a>
+                    <a href="{{ route('public.enseignants') }}" class="px-4 py-2 rounded-full {{ request()->routeIs('public.enseignants') ? 'bg-emerald-50 text-emerald-700 font-bold' : 'text-slate-600 hover:text-emerald-600 font-semibold' }} transition-all text-[14px]">Enseignants</a>
                     <a href="{{ route('public.actualites') }}" class="px-4 py-2 rounded-full {{ request()->routeIs('public.actualites') ? 'bg-emerald-50 text-emerald-700 font-bold' : 'text-slate-600 hover:text-emerald-600 font-semibold' }} transition-all text-[14px]">Actualités</a>
-                    <a href="{{ route('public.contact') }}" class="px-4 py-2 rounded-full {{ request()->routeIs('public.contact') ? 'bg-emerald-50 text-emerald-800 font-bold' : 'text-slate-600 hover:text-emerald-700 font-semibold' }} transition-all text-[14px]">Contact</a>
+                    <a href="{{ route('public.contact') }}" class="px-4 py-2 rounded-full {{ request()->routeIs('public.contact') ? 'bg-emerald-50 text-emerald-700 font-bold' : 'text-slate-600 hover:text-emerald-600 font-semibold' }} transition-all text-[14px]">Contact</a>
                 </div>
 
                 <!-- Actions -->
                 <div class="hidden md:flex items-center gap-8">
-                    <a href="{{ route('login') }}" class="text-slate-500 hover:text-red-600 font-bold text-sm transition-colors">Connexion</a>
-                    <a href="{{ route('preinscriptions.create') }}" class="bg-red-600 text-white px-8 py-4 rounded-2xl font-bold text-sm hover:bg-red-700 transition shadow-xl shadow-red-100 flex items-center gap-3 group">
+                    <a href="{{ route('login') }}" class="text-slate-500 hover:text-emerald-600 font-bold text-sm transition-colors">Connexion</a>
+                    <a href="{{ route('preinscriptions.create') }}" class="bg-emerald-600 text-white px-8 py-4 rounded-2xl font-bold text-sm hover:bg-emerald-700 transition shadow-xl shadow-emerald-100 flex items-center gap-3 group">
                         S'inscrire
                         <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7"></path></svg>
                     </a>
