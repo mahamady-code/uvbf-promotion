@@ -70,6 +70,10 @@ Route::get('/contact', function() {
     return view('public.contact');
 })->name('public.contact');
 
+Route::get('/a-propos', function() {
+    return view('public.about');
+})->name('public.about');
+
 Route::get('/injecter-formations', function() {
     $titres = [
         'Mathématiques Informatique',

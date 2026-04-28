@@ -17,6 +17,7 @@
                 
                 <!-- Menu Bureau -->
                 <div class="hidden md:flex items-center space-x-8">
+                    <a href="{{ route('public.about') }}" class="text-slate-600 hover:text-uv-green-600 font-semibold text-sm tracking-wide transition">L'UVBF</a>
                     <a href="{{ route('public.formations') }}" class="text-slate-600 hover:text-uv-green-600 font-semibold text-sm tracking-wide transition">Formations</a>
                     <a href="{{ route('public.debouches') }}" class="text-slate-600 hover:text-uv-green-600 font-semibold text-sm tracking-wide transition">Débouchés</a>
                     <a href="{{ route('public.enseignants') }}" class="text-slate-600 hover:text-uv-green-600 font-semibold text-sm tracking-wide transition">L'Équipe</a>
@@ -44,6 +45,7 @@
 
         <!-- Menu Mobile (Caché par défaut) -->
         <div id="mobile-menu" class="hidden md:hidden absolute w-full bg-white border-b border-slate-100 shadow-xl pb-6 pt-2 px-4 flex flex-col space-y-4">
+            <a href="{{ route('public.about') }}" class="text-slate-600 font-bold block px-2 py-1 hover:text-uv-green-600">L'UVBF</a>
             <a href="{{ route('public.formations') }}" class="text-slate-600 font-bold block px-2 py-1 hover:text-uv-green-600">Formations</a>
             <a href="{{ route('public.debouches') }}" class="text-slate-600 font-bold block px-2 py-1 hover:text-uv-green-600">Débouchés</a>
             <a href="{{ route('public.enseignants') }}" class="text-slate-600 font-bold block px-2 py-1 hover:text-uv-green-600">L'Équipe</a>
