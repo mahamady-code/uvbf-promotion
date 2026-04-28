@@ -42,24 +42,49 @@
         </div>
     </div>
 
-    <!-- 2. Menu de Navigation Moderne -->
-    <nav class="bg-white/90 backdrop-blur-md border-b border-slate-100 sticky top-0 z-50">
+    <!-- 2. Menu de Navigation Moderne (Style Académique Premium) -->
+    <nav class="bg-slate-50/95 backdrop-blur-md border-b border-slate-200/60 sticky top-0 z-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20">
-                <!-- Liens de Navigation -->
-                <div class="flex items-center space-x-2">
-                    <a href="{{ route('public.home') }}" class="px-4 py-2 rounded-xl {{ request()->routeIs('public.home') ? 'bg-[#006837]/10 text-[#006837] font-bold' : 'text-slate-600 hover:text-[#006837] font-semibold' }} transition-all text-[14px]">Accueil</a>
-                    <a href="{{ route('public.about') }}" class="px-4 py-2 rounded-xl {{ request()->routeIs('public.about') ? 'bg-[#006837]/10 text-[#006837] font-bold' : 'text-slate-600 hover:text-[#006837] font-semibold' }} transition-all text-[14px]">L'Université</a>
-                    <a href="{{ route('public.formations') }}" class="px-4 py-2 rounded-xl {{ request()->routeIs('public.formations') ? 'bg-[#006837]/10 text-[#006837] font-bold' : 'text-slate-600 hover:text-[#006837] font-semibold' }} transition-all text-[14px]">Formations</a>
-                    <a href="{{ route('public.enseignants') }}" class="px-4 py-2 rounded-xl {{ request()->routeIs('public.enseignants') ? 'bg-[#006837]/10 text-[#006837] font-bold' : 'text-slate-600 hover:text-[#006837] font-semibold' }} transition-all text-[14px]">Enseignants</a>
-                    <a href="{{ route('public.actualites') }}" class="px-4 py-2 rounded-xl {{ request()->routeIs('public.actualites') ? 'bg-[#006837]/10 text-[#006837] font-bold' : 'text-slate-600 hover:text-[#006837] font-semibold' }} transition-all text-[14px]">Actualités</a>
-                    <a href="{{ route('public.contact') }}" class="px-4 py-2 rounded-xl {{ request()->routeIs('public.contact') ? 'bg-[#006837]/10 text-[#006837] font-bold' : 'text-slate-600 hover:text-[#006837] font-semibold' }} transition-all text-[14px]">Contact</a>
+                <!-- Liens de Navigation (Desktop) -->
+                <div class="hidden md:flex items-center space-x-1">
+                    <a href="{{ route('public.home') }}" class="px-4 py-2.5 rounded-xl {{ request()->routeIs('public.home') ? 'bg-[#006837] text-white font-bold shadow-lg shadow-emerald-900/20' : 'text-slate-600 hover:bg-slate-200/50 hover:text-[#006837] font-semibold' }} transition-all text-[13px]">Accueil</a>
+                    <a href="{{ route('public.about') }}" class="px-4 py-2.5 rounded-xl {{ request()->routeIs('public.about') ? 'bg-[#006837] text-white font-bold shadow-lg shadow-emerald-900/20' : 'text-slate-600 hover:bg-slate-200/50 hover:text-[#006837] font-semibold' }} transition-all text-[13px]">L'Université</a>
+                    <a href="{{ route('public.formations') }}" class="px-4 py-2.5 rounded-xl {{ request()->routeIs('public.formations') ? 'bg-[#006837] text-white font-bold shadow-lg shadow-emerald-900/20' : 'text-slate-600 hover:bg-slate-200/50 hover:text-[#006837] font-semibold' }} transition-all text-[13px]">Formations</a>
+                    <a href="{{ route('public.enseignants') }}" class="px-4 py-2.5 rounded-xl {{ request()->routeIs('public.enseignants') ? 'bg-[#006837] text-white font-bold shadow-lg shadow-emerald-900/20' : 'text-slate-600 hover:bg-slate-200/50 hover:text-[#006837] font-semibold' }} transition-all text-[13px]">Enseignants</a>
+                    <a href="{{ route('public.actualites') }}" class="px-4 py-2.5 rounded-xl {{ request()->routeIs('public.actualites') ? 'bg-[#006837] text-white font-bold shadow-lg shadow-emerald-900/20' : 'text-slate-600 hover:bg-slate-200/50 hover:text-[#006837] font-semibold' }} transition-all text-[13px]">Actualités</a>
+                    <a href="{{ route('public.contact') }}" class="px-4 py-2.5 rounded-xl {{ request()->routeIs('public.contact') ? 'bg-[#006837] text-white font-bold shadow-lg shadow-emerald-900/20' : 'text-slate-600 hover:bg-slate-200/50 hover:text-[#006837] font-semibold' }} transition-all text-[13px]">Contact</a>
                 </div>
 
-                <!-- Actions (Vidé pour plus de sécurité) -->
-                <div class="flex items-center">
-                    <!-- Accès admin caché : utilisez /login directement -->
+                <!-- Logo Mobile (Visible uniquement sur mobile dans la nav) -->
+                <div class="md:hidden flex items-center">
+                    <span class="text-xl font-black text-[#006837] tracking-tighter">UVBF</span>
                 </div>
+
+                <!-- Bouton Menu Mobile -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="p-2 rounded-xl bg-slate-200/50 text-[#006837]">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                    </button>
+                </div>
+
+                <!-- Actions (Desktop Discret) -->
+                <div class="hidden lg:flex items-center">
+                    <div class="h-8 w-[1px] bg-slate-200 mx-6"></div>
+                    <span class="text-[10px] font-black uppercase tracking-widest text-slate-400">Portail Officiel</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu Mobile Drawer (Caché par défaut) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 animate-in slide-in-from-top duration-300">
+            <div class="px-4 pt-2 pb-6 space-y-1">
+                <a href="{{ route('public.home') }}" class="block px-4 py-3 rounded-xl font-bold text-slate-700 hover:bg-slate-50">Accueil</a>
+                <a href="{{ route('public.about') }}" class="block px-4 py-3 rounded-xl font-bold text-slate-700 hover:bg-slate-50">L'Université</a>
+                <a href="{{ route('public.formations') }}" class="block px-4 py-3 rounded-xl font-bold text-slate-700 hover:bg-slate-50">Formations</a>
+                <a href="{{ route('public.enseignants') }}" class="block px-4 py-3 rounded-xl font-bold text-slate-700 hover:bg-slate-50">Enseignants</a>
+                <a href="{{ route('public.actualites') }}" class="block px-4 py-3 rounded-xl font-bold text-slate-700 hover:bg-slate-50">Actualités</a>
+                <a href="{{ route('public.contact') }}" class="block px-4 py-3 rounded-xl font-bold text-slate-700 hover:bg-slate-50 text-[#006837]">Contact</a>
             </div>
         </div>
     </nav>
