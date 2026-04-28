@@ -56,9 +56,9 @@
                     <a href="{{ route('public.contact') }}" class="px-4 py-2 rounded-xl {{ request()->routeIs('public.contact') ? 'bg-[#006837]/10 text-[#006837] font-bold' : 'text-slate-600 hover:text-[#006837] font-semibold' }} transition-all text-[14px]">Contact</a>
                 </div>
 
-                <!-- Actions -->
+                <!-- Actions (Vidé pour plus de sécurité) -->
                 <div class="flex items-center">
-                    <a href="{{ route('login') }}" class="text-slate-500 hover:text-[#006837] font-bold text-sm transition-colors border-2 border-slate-100 px-6 py-2 rounded-xl hover:border-[#006837] hover:bg-emerald-50">Connexion Espace Admin</a>
+                    <!-- Accès admin caché : utilisez /login directement -->
                 </div>
             </div>
         </div>
