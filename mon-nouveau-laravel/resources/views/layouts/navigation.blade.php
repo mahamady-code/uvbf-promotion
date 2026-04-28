@@ -30,6 +30,9 @@
                     <x-nav-link :href="route('preinscriptions.index')" :active="request()->routeIs('preinscriptions.*')">
                         Dossiers Candidats
                     </x-nav-link>
+                    <x-nav-link :href="route('register')" :active="request()->routeIs('register')">
+                        Utilisateurs
+                    </x-nav-link>
                 </div>
             </div>
 
