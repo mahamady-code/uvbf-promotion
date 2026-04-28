@@ -70,11 +70,13 @@
                     @endforeach
                 </div>
 
-                <!-- Bouton Admission (Appel à l'action) -->
+                <!-- Actions (Desktop Discret) -->
                 <div class="hidden lg:flex items-center">
-                    <a href="{{ route('preinscriptions.create') }}" style="background-color: #006837;" class="px-8 py-3 rounded-xl text-white font-black text-[10px] uppercase tracking-widest hover:scale-105 transition-all shadow-xl shadow-emerald-900/20">
-                        Candidature en ligne
-                    </a>
+                    <div class="h-8 w-[1px] bg-slate-100 mx-6"></div>
+                    <div class="flex flex-col text-right">
+                        <span class="text-[9px] font-black uppercase tracking-[0.2em] text-slate-400">Portail Officiel</span>
+                        <span class="text-[10px] font-black text-[#006837]">2026 • Session Ouverte</span>
+                    </div>
                 </div>
 
                 <!-- Bouton Menu Mobile -->

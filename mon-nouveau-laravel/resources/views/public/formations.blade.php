@@ -52,12 +52,12 @@
                 <div class="flex items-center justify-between pt-10 border-t border-slate-50 relative z-10">
                     <div class="flex flex-col">
                         <span class="text-[9px] font-black text-slate-400 uppercase tracking-widest">Mode</span>
-                        <span class="text-sm font-bold text-slate-900">100% Digital</span>
+                        <span class="text-sm font-bold text-slate-900">100% Digital & Flexible</span>
                     </div>
-                    <a href="{{ route('preinscriptions.create') }}" style="background-color: #006837;" class="flex items-center gap-6 text-white font-black uppercase text-xs tracking-widest hover:scale-105 transition-all group px-8 py-4 rounded-[2rem] shadow-xl shadow-emerald-900/20">
-                        Postuler
-                        <svg class="w-5 h-5 group-hover:translate-x-2 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M14 5l7 7-7 7"></path></svg>
-                    </a>
+                    <div class="flex flex-col text-right">
+                        <span class="text-[9px] font-black text-slate-400 uppercase tracking-widest">Niveau</span>
+                        <span class="text-sm font-bold text-[#006837]">Certification Reconnue</span>
+                    </div>
                 </div>
             </div>
             @empty

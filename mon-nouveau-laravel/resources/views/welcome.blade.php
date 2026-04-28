@@ -28,12 +28,8 @@
                 </p>
                 
                 <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
-                    <a href="{{ route('preinscriptions.create') }}" style="background-color: #006837;" class="group px-12 py-6 rounded-2xl text-white font-black text-xs uppercase tracking-widest hover:scale-105 transition-all duration-500 shadow-2xl shadow-emerald-900/30 flex items-center gap-6">
-                        Postuler maintenant
-                        <svg class="w-5 h-5 group-hover:translate-x-2 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
-                    </a>
-                    <a href="{{ route('public.formations') }}" class="px-12 py-6 rounded-2xl bg-white text-slate-900 font-black text-xs uppercase tracking-widest border border-slate-200 hover:border-[#006837] transition-all duration-500">
-                        Voir les programmes
+                    <a href="{{ route('public.formations') }}" class="px-12 py-6 rounded-2xl bg-white text-slate-900 font-black text-xs uppercase tracking-widest border border-slate-200 hover:border-[#006837] transition-all duration-500 shadow-xl shadow-slate-100/50">
+                        Découvrir les programmes
                     </a>
                 </div>
             </div>
