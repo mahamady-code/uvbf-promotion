@@ -57,12 +57,8 @@
                 </div>
 
                 <!-- Actions -->
-                <div class="flex items-center gap-8">
-                    <a href="{{ route('login') }}" class="text-slate-500 hover:text-[#006837] font-bold text-sm transition-colors">Connexion Espace Admin</a>
-                    <a href="{{ route('preinscriptions.create') }}" style="background-color: #006837;" class="text-white px-8 py-3.5 rounded-2xl font-bold text-sm hover:opacity-90 transition shadow-lg shadow-emerald-900/10 flex items-center gap-3 group">
-                        Postuler maintenant
-                        <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M9 5l7 7-7 7"></path></svg>
-                    </a>
+                <div class="flex items-center">
+                    <a href="{{ route('login') }}" class="text-slate-500 hover:text-[#006837] font-bold text-sm transition-colors border-2 border-slate-100 px-6 py-2 rounded-xl hover:border-[#006837] hover:bg-emerald-50">Connexion Espace Admin</a>
                 </div>
             </div>
         </div>
