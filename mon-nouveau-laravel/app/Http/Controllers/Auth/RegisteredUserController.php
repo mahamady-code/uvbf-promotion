@@ -20,6 +20,10 @@ class RegisteredUserController extends Controller
      */
     public function create(): View
     {
+        if (Auth::user()->email !== 'admin@uvbf.bf') {
+            abort(403, 'Action non autorisée. Seul l\'Administrateur principal peut créer des comptes.');
+        }
+
         return view('auth.register');
     }
 
@@ -30,6 +34,10 @@ class RegisteredUserController extends Controller
      */
     public function store(Request $request): RedirectResponse
     {
+        if (Auth::user()->email !== 'admin@uvbf.bf') {
+            abort(403);
+        }
+
         $request->validate([
             'name' => ['required', 'string', 'max:255'],
             'email' => ['required', 'string', 'lowercase', 'email', 'max:255', 'unique:'.User::class],
