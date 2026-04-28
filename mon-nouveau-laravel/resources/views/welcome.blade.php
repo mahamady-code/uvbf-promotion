@@ -25,13 +25,15 @@
                         Maîtrisez les technologies de pointe à l'UVBF. Notre Licence en Sciences Informatiques vous propulse au cœur de l'innovation : IA, Cyber-sécurité et Développement de haut niveau.
                     </p>
                     
-                    <div class="flex flex-col sm:flex-row gap-6 sm:justify-center lg:justify-start items-center">
-                        <a href="{{ route('preinscriptions.create') }}" style="background-color: #008b38;" class="group w-full sm:w-auto px-10 py-5 rounded-2xl text-white font-bold hover:opacity-90 transition-all duration-300 shadow-xl shadow-emerald-900/10 flex justify-center items-center gap-3">
-                            Postuler maintenant
-                            <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    <div class="flex flex-col sm:flex-row gap-5 sm:justify-center lg:justify-start items-center">
+                        <a href="{{ route('preinscriptions.create') }}" style="background-color: #006837;" class="group w-full sm:w-auto px-8 py-4 rounded-2xl text-white font-bold hover:opacity-90 transition-all duration-300 shadow-xl shadow-emerald-900/20 flex justify-center items-center gap-4">
+                            <span class="text-sm uppercase tracking-wider">Postuler maintenant</span>
+                            <div class="w-8 h-8 bg-white/20 rounded-full flex items-center justify-center group-hover:rotate-12 transition-transform">
+                                <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                            </div>
                         </a>
-                        <a href="{{ route('public.formations') }}" class="group w-full sm:w-auto px-10 py-5 rounded-2xl bg-white text-slate-900 font-bold border-2 border-slate-100 hover:border-[#008b38] hover:text-[#008b38] transition-all duration-300 flex justify-center items-center gap-2">
-                            Voir le cursus
+                        <a href="{{ route('public.formations') }}" class="group w-full sm:w-auto px-8 py-4 rounded-2xl bg-white text-slate-900 font-bold border-2 border-slate-100 hover:border-[#006837] hover:text-[#006837] transition-all duration-300 flex justify-center items-center gap-2 shadow-sm hover:shadow-md">
+                            <span class="text-sm uppercase tracking-wider">Voir le cursus</span>
                         </a>
                     </div>
                 </div>
