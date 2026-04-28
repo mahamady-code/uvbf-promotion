@@ -14,54 +14,47 @@
     </style>
 </head>
 <body class="antialiased bg-white text-slate-900 selection:bg-emerald-500 selection:text-white">
-
-    <!-- 1. Top Bar UVBF (Contacts) -->
-    <div class="bg-[#008b38] text-white py-3 text-[11px] font-bold tracking-widest border-b border-white/10">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
-            <div class="flex gap-8">
-                <span class="flex items-center gap-2">
-                    <svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
-                    (+226) 02 20 31 31
-                </span>
-                <span class="flex items-center gap-2">
-                    <svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
-                    INFO@UV.BF
-                </span>
+    <!-- 1. Barre Verte Officielle (Style UVBF) -->
+    <div style="background-color: #006837;" class="py-6 text-white border-b-4 border-[#004a26]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-8">
+            <!-- Logo et Slogan -->
+            <div class="flex items-center gap-6">
+                <div class="bg-white p-2 rounded shadow-sm">
+                    <img src="{{ asset('image/logo.png') }}" class="h-16 w-auto" alt="Logo UVBF">
+                </div>
+                <div class="flex flex-col">
+                    <span class="text-3xl font-bold tracking-tight">UV-BF</span>
+                    <span class="text-sm font-medium opacity-90">Une formation universitaire de qualité pour tous !</span>
+                </div>
             </div>
-            <div class="hidden sm:block opacity-90 uppercase tracking-tighter">République du Burkina Faso</div>
+
+            <!-- Contacts Rapides -->
+            <div class="flex items-center gap-12 text-[11px] font-bold">
+                <div class="flex flex-col">
+                    <span class="uppercase opacity-80 mb-1">Téléphone</span>
+                    <span class="text-sm text-yellow-400 leading-none tracking-tight">(+226) 02 20 31 31 / (+226) 50 54 35 35</span>
+                </div>
+                <div class="flex flex-col">
+                    <span class="uppercase opacity-80 mb-1">E-mail</span>
+                    <span class="text-sm text-yellow-400 leading-none tracking-tight">info@uv.bf</span>
+                </div>
+            </div>
         </div>
     </div>
 
-    <!-- 2. Barre de Navigation Principale -->
-    <nav class="bg-white/80 backdrop-blur-xl sticky top-0 z-50 border-b border-slate-100">
+    <!-- 2. Menu de Navigation (Blanc) -->
+    <nav class="bg-white border-b border-slate-200 sticky top-0 z-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-24">
-                <!-- Logo -->
-                <a href="{{ route('public.home') }}" class="flex items-center gap-4 group">
-                    <img src="{{ asset('image/logo.png') }}" class="h-14 w-auto transition-transform group-hover:scale-105" alt="UVBF Logo">
-                    <div class="h-10 w-px bg-slate-200 hidden md:block"></div>
-                    <span class="text-2xl font-extrabold tracking-tight text-slate-900 hidden md:block">UVBF</span>
-                </a>
-                
-                <!-- Menu Principal -->
-                <div class="hidden lg:flex items-center space-x-1">
-                    <a href="{{ route('public.home') }}" class="px-4 py-2 rounded-full {{ request()->routeIs('public.home') ? 'bg-[#008b38]/10 text-[#008b38] font-bold' : 'text-slate-600 hover:text-[#008b38] font-semibold' }} transition-all text-[14px]">Accueil</a>
-                    <a href="{{ route('public.about') }}" class="px-4 py-2 rounded-full {{ request()->routeIs('public.about') ? 'bg-[#008b38]/10 text-[#008b38] font-bold' : 'text-slate-600 hover:text-[#008b38] font-semibold' }} transition-all text-[14px]">L'Université</a>
-                    <a href="{{ route('public.formations') }}" class="px-4 py-2 rounded-full {{ request()->routeIs('public.formations') ? 'bg-[#008b38]/10 text-[#008b38] font-bold' : 'text-slate-600 hover:text-[#008b38] font-semibold' }} transition-all text-[14px]">Formations</a>
-                    <a href="{{ route('public.enseignants') }}" class="px-4 py-2 rounded-full {{ request()->routeIs('public.enseignants') ? 'bg-[#008b38]/10 text-[#008b38] font-bold' : 'text-slate-600 hover:text-[#008b38] font-semibold' }} transition-all text-[14px]">Enseignants</a>
-                    <a href="{{ route('public.actualites') }}" class="px-4 py-2 rounded-full {{ request()->routeIs('public.actualites') ? 'bg-[#008b38]/10 text-[#008b38] font-bold' : 'text-slate-600 hover:text-[#008b38] font-semibold' }} transition-all text-[14px]">Actualités</a>
-                    <a href="{{ route('public.contact') }}" class="px-4 py-2 rounded-full {{ request()->routeIs('public.contact') ? 'bg-[#008b38]/10 text-[#008b38] font-bold' : 'text-slate-600 hover:text-[#008b38] font-semibold' }} transition-all text-[14px]">Contact</a>
+            <div class="flex items-center justify-start h-16 overflow-x-auto no-scrollbar">
+                <div class="flex items-center space-x-8 whitespace-nowrap">
+                    <a href="{{ route('public.home') }}" class="text-[12px] font-black uppercase tracking-wider h-16 flex items-center border-b-4 {{ request()->routeIs('public.home') ? 'border-red-600 text-slate-900' : 'border-transparent text-slate-600 hover:text-[#006837]' }} transition-all">ACCUEIL</a>
+                    <a href="{{ route('public.about') }}" class="text-[12px] font-black uppercase tracking-wider h-16 flex items-center border-b-4 {{ request()->routeIs('public.about') ? 'border-red-600 text-slate-900' : 'border-transparent text-slate-600 hover:text-[#006837]' }} transition-all">NOTRE UNIVERSITÉ</a>
+                    <a href="{{ route('public.formations') }}" class="text-[12px] font-black uppercase tracking-wider h-16 flex items-center border-b-4 {{ request()->routeIs('public.formations') ? 'border-red-600 text-slate-900' : 'border-transparent text-slate-600 hover:text-[#006837]' }} transition-all">FORMATIONS / CERTIFICATIONS</a>
+                    <a href="{{ route('preinscriptions.create') }}" class="text-[12px] font-black uppercase tracking-wider h-16 flex items-center border-b-4 {{ request()->routeIs('preinscriptions.create') ? 'border-red-600 text-slate-900' : 'border-transparent text-slate-600 hover:text-[#006837]' }} transition-all">ORIENTATION / ADMISSION</a>
+                    <a href="{{ route('public.enseignants') }}" class="text-[12px] font-black uppercase tracking-wider h-16 flex items-center border-b-4 {{ request()->routeIs('public.enseignants') ? 'border-red-600 text-slate-900' : 'border-transparent text-slate-600 hover:text-[#006837]' }} transition-all">ESPACE ENSEIGNANT</a>
+                    <a href="{{ route('public.actualites') }}" class="text-[12px] font-black uppercase tracking-wider h-16 flex items-center border-b-4 {{ request()->routeIs('public.actualites') ? 'border-red-600 text-slate-900' : 'border-transparent text-slate-600 hover:text-[#006837]' }} transition-all">ACTUALITÉS</a>
+                    <a href="#" class="text-[12px] font-black uppercase tracking-wider h-16 flex items-center border-b-4 border-transparent text-slate-600 hover:text-[#006837] transition-all">FAQ</a>
                 </div>
-
-                <!-- Actions -->
-                <div class="hidden md:flex items-center gap-8">
-                    <a href="{{ route('login') }}" class="text-slate-500 hover:text-[#008b38] font-bold text-sm transition-colors">Connexion</a>
-                    <a href="{{ route('preinscriptions.create') }}" style="background-color: #008b38;" class="text-white px-8 py-4 rounded-2xl font-bold text-sm hover:opacity-90 transition shadow-xl shadow-emerald-900/10 flex items-center gap-3 group">
-                        S'inscrire
-                        <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7"></path></svg>
-                    </a>
-                </div>
-
             </div>
         </div>
     </nav>
