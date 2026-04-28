@@ -13,20 +13,20 @@
 </head>
 <body class="antialiased bg-white text-slate-900 selection:bg-emerald-500 selection:text-white">
 
-    <!-- 1. Top Bar Fine (Contacts) -->
-    <div class="bg-slate-900 text-slate-400 py-3 text-[11px] font-bold tracking-widest border-b border-slate-800">
+    <!-- 1. Top Bar UVBF (Contacts) -->
+    <div class="bg-[#008b38] text-white py-3 text-[11px] font-bold tracking-widest border-b border-white/10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
             <div class="flex gap-8">
                 <span class="flex items-center gap-2">
-                    <svg class="w-3 h-3 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                    <svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
                     (+226) 02 20 31 31
                 </span>
                 <span class="flex items-center gap-2">
-                    <svg class="w-3 h-3 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                    <svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
                     INFO@UV.BF
                 </span>
             </div>
-            <div class="hidden sm:block opacity-70 uppercase tracking-tighter">République du Burkina Faso</div>
+            <div class="hidden sm:block opacity-90 uppercase tracking-tighter">République du Burkina Faso</div>
         </div>
     </div>
 
@@ -43,18 +43,18 @@
                 
                 <!-- Menu Principal -->
                 <div class="hidden lg:flex items-center space-x-1">
-                    <a href="{{ route('public.home') }}" class="px-4 py-2 rounded-full {{ request()->routeIs('public.home') ? 'bg-emerald-50 text-emerald-700 font-bold' : 'text-slate-600 hover:text-emerald-600 font-semibold' }} transition-all text-[14px]">Accueil</a>
-                    <a href="{{ route('public.about') }}" class="px-4 py-2 rounded-full {{ request()->routeIs('public.about') ? 'bg-emerald-50 text-emerald-700 font-bold' : 'text-slate-600 hover:text-emerald-600 font-semibold' }} transition-all text-[14px]">L'Université</a>
-                    <a href="{{ route('public.formations') }}" class="px-4 py-2 rounded-full {{ request()->routeIs('public.formations') ? 'bg-emerald-50 text-emerald-700 font-bold' : 'text-slate-600 hover:text-emerald-600 font-semibold' }} transition-all text-[14px]">Formations</a>
-                    <a href="{{ route('public.enseignants') }}" class="px-4 py-2 rounded-full {{ request()->routeIs('public.enseignants') ? 'bg-emerald-50 text-emerald-700 font-bold' : 'text-slate-600 hover:text-emerald-600 font-semibold' }} transition-all text-[14px]">Enseignants</a>
-                    <a href="{{ route('public.actualites') }}" class="px-4 py-2 rounded-full {{ request()->routeIs('public.actualites') ? 'bg-emerald-50 text-emerald-700 font-bold' : 'text-slate-600 hover:text-emerald-600 font-semibold' }} transition-all text-[14px]">Actualités</a>
-                    <a href="{{ route('public.contact') }}" class="px-4 py-2 rounded-full {{ request()->routeIs('public.contact') ? 'bg-emerald-50 text-emerald-700 font-bold' : 'text-slate-600 hover:text-emerald-600 font-semibold' }} transition-all text-[14px]">Contact</a>
+                    <a href="{{ route('public.home') }}" class="px-4 py-2 rounded-full {{ request()->routeIs('public.home') ? 'bg-[#008b38]/10 text-[#008b38] font-bold' : 'text-slate-600 hover:text-[#008b38] font-semibold' }} transition-all text-[14px]">Accueil</a>
+                    <a href="{{ route('public.about') }}" class="px-4 py-2 rounded-full {{ request()->routeIs('public.about') ? 'bg-[#008b38]/10 text-[#008b38] font-bold' : 'text-slate-600 hover:text-[#008b38] font-semibold' }} transition-all text-[14px]">L'Université</a>
+                    <a href="{{ route('public.formations') }}" class="px-4 py-2 rounded-full {{ request()->routeIs('public.formations') ? 'bg-[#008b38]/10 text-[#008b38] font-bold' : 'text-slate-600 hover:text-[#008b38] font-semibold' }} transition-all text-[14px]">Formations</a>
+                    <a href="{{ route('public.enseignants') }}" class="px-4 py-2 rounded-full {{ request()->routeIs('public.enseignants') ? 'bg-[#008b38]/10 text-[#008b38] font-bold' : 'text-slate-600 hover:text-[#008b38] font-semibold' }} transition-all text-[14px]">Enseignants</a>
+                    <a href="{{ route('public.actualites') }}" class="px-4 py-2 rounded-full {{ request()->routeIs('public.actualites') ? 'bg-[#008b38]/10 text-[#008b38] font-bold' : 'text-slate-600 hover:text-[#008b38] font-semibold' }} transition-all text-[14px]">Actualités</a>
+                    <a href="{{ route('public.contact') }}" class="px-4 py-2 rounded-full {{ request()->routeIs('public.contact') ? 'bg-[#008b38]/10 text-[#008b38] font-bold' : 'text-slate-600 hover:text-[#008b38] font-semibold' }} transition-all text-[14px]">Contact</a>
                 </div>
 
                 <!-- Actions -->
                 <div class="hidden md:flex items-center gap-8">
-                    <a href="{{ route('login') }}" class="text-slate-500 hover:text-emerald-600 font-bold text-sm transition-colors">Connexion</a>
-                    <a href="{{ route('preinscriptions.create') }}" class="bg-emerald-600 text-white px-8 py-4 rounded-2xl font-bold text-sm hover:bg-emerald-700 transition shadow-xl shadow-emerald-100 flex items-center gap-3 group">
+                    <a href="{{ route('login') }}" class="text-slate-500 hover:text-[#008b38] font-bold text-sm transition-colors">Connexion</a>
+                    <a href="{{ route('preinscriptions.create') }}" class="bg-[#008b38] text-white px-8 py-4 rounded-2xl font-bold text-sm hover:bg-[#006e2c] transition shadow-xl shadow-emerald-100 flex items-center gap-3 group">
                         S'inscrire
                         <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7"></path></svg>
                     </a>
