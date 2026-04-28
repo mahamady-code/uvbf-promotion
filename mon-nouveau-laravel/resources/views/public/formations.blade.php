@@ -37,12 +37,12 @@
                     </p>
                 </div>
 
-                <div class="flex items-center justify-between pt-8 border-t border-slate-50">
-                    <span class="text-[10px] font-black text-slate-300 uppercase tracking-widest">Licence SIA</span>
-                    <a href="{{ route('preinscriptions.create') }}" class="flex items-center gap-3 text-slate-900 font-black uppercase text-[10px] tracking-widest hover:text-[#008b38] transition-all group/btn">
-                        S'inscrire
-                        <div class="w-8 h-8 bg-slate-900 rounded-full flex items-center justify-center group-hover/btn:bg-[#008b38] transition-all">
-                            <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M14 5l7 7-7 7"></path></svg>
+                <div class="flex items-center justify-between pt-10 border-t border-slate-50">
+                    <span class="text-sm font-black text-slate-300 uppercase tracking-widest">Licence Professionnelle</span>
+                    <a href="{{ route('preinscriptions.create') }}" style="background-color: #008b38;" class="flex items-center gap-4 text-white font-black uppercase text-xs tracking-widest hover:opacity-90 transition-all group/btn px-6 py-3 rounded-2xl shadow-lg shadow-emerald-900/10">
+                        S'inscrire Maintenant
+                        <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center transition-all">
+                            <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M14 5l7 7-7 7"></path></svg>
                         </div>
                     </a>
                 </div>

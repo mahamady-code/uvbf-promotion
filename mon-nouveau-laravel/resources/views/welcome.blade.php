@@ -26,7 +26,7 @@
                     </p>
                     
                     <div class="flex flex-col sm:flex-row gap-6 sm:justify-center lg:justify-start items-center">
-                        <a href="{{ route('preinscriptions.create') }}" class="group w-full sm:w-auto px-10 py-5 rounded-2xl bg-[#008b38] text-white font-bold hover:bg-[#006e2c] transition-all duration-300 shadow-xl shadow-emerald-100 flex justify-center items-center gap-3">
+                        <a href="{{ route('preinscriptions.create') }}" style="background-color: #008b38;" class="group w-full sm:w-auto px-10 py-5 rounded-2xl text-white font-bold hover:opacity-90 transition-all duration-300 shadow-xl shadow-emerald-900/10 flex justify-center items-center gap-3">
                             Postuler maintenant
                             <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
                         </a>
