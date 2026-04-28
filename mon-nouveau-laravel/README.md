@@ -1,78 +1,81 @@
-# Projet UVBF - Plateforme de Promotion & Préinscription
+# 🎓 UVBF - Portail de Promotion (Licence Informatique)
 
-Ce projet est une application web complète (Vitrine + Administration) développée sous **Laravel 11**. 
-Il a été conçu pour digitaliser la promotion de la Licence en Informatique Appliquée de l'UVBF (Université Virtuelle du Burkina Faso).
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
 
----
-
-## 🚀 Fonctionnalités Principales
-
-**1. Espace Public (Vitrine pour étudiants) :**
-- Une interface premium, fluide et *100% responsive* (adaptée aux smartphones et PC) construite avec Tailwind CSS.
-- **Nos Formations** : Liste des programmes d'étude, niveaux requis et descriptions.
-- **Notre Équipe** : Trombinoscope des enseignants impliqués.
-- **Actualités & Débouchés** : Informations dynamiques liées à la vie universitaire et aux carrières IT.
-- **Formulaire de Préinscription** : Formulaire intelligent connecté avec dépôt de pièce jointe sécurisé (PDF, Images).
-
-**2. Espace Administrateur (Back-office privé) :**
-- Tableau de bord avec statistiques dynamiques en temps réel.
-- **Système CRUD complet** pour gérer l'intégralité du site : ajouts, modifications, suppressions (Formations, Enseignants, Actus...).
-- Espace de gestion "Dossiers Candidats" permettant de lister les préinscriptions reçues et de télécharger leurs pièces jointes.
+Ce projet est une plateforme vitrine moderne conçue pour promouvoir la **Licence en Sciences Informatiques & Applications** de l'Université Virtuelle du Burkina Faso (UVBF). Elle permet aux futurs étudiants de découvrir le programme, les enseignants, et de réaliser leur pré-inscription en ligne.
 
 ---
 
-## 🛠️ Guide d'Installation (Pour le correcteur)
+## ✨ Fonctionnalités Clés
 
-Prérequis recommandés : PHP 8.2+, Node.js, Composer, et une base de données MySQL.
+### 🌍 Partie Publique
+- **Accueil Dynamique** : Présentation premium avec intégration vidéo et visuels modernes.
+- **Catalogue des Formations** : Liste détaillée des filières disponibles.
+- **Équipe Pédagogique** : Présentation des enseignants.
+- **Actualités** : Flux d'informations sur la vie universitaire.
+- **Pré-inscription en ligne** : Formulaire complet pour soumettre sa candidature.
 
-1. **Cloner ou ouvrir le dossier du projet.**
-2. **Installer les dépendances PHP :**
+### 🔐 Administration (Dashboard)
+- **Tableau de Bord** : Statistiques en temps réel sur les inscriptions et les contenus.
+- **Gestion CRUD** : Contrôle total sur les formations, enseignants et actualités.
+- **Suivi des Candidats** : Visualisation et gestion des dossiers de pré-inscription.
+- **Export de Données** : Possibilité d'exporter les listes de candidats.
+
+---
+
+## 🛠️ Stack Technique
+- **Framework** : Laravel 11
+- **Styling** : Tailwind CSS
+- **Frontend** : Blade & Alpine.js
+- **Base de données** : MySQL
+- **Assets** : Vite.js
+
+---
+
+## 🚀 Installation & Lancement
+
+1. **Cloner le projet**
+   ```bash
+   git clone https://github.com/mahamady-code/uvbf-promotion.git
+   cd uvbf-promotion
+   ```
+
+2. **Installer les dépendances**
    ```bash
    composer install
-   ```
-3. **Installer les dépendances Front-End :**
-   ```bash
    npm install
    ```
-4. **Configuration de la Base de Données :**
-   Renommez `.env.example` en `.env` (si ce n'est pas fait). Créez une base de données dans votre SGBD (ex: `esta_db`) et mettez à jour votre fichier `.env` :
-   ```env
-   DB_CONNECTION=mysql
-   DB_HOST=127.0.0.1
-   DB_PORT=3306
-   DB_DATABASE=votre_nom_de_base
-   DB_USERNAME=root
-   DB_PASSWORD=
-   ```
-5. **Générer la clé d'application et lier le stockage (pour les CV) :**
+
+3. **Configuration**
+   - Copier le fichier `.env.example` vers `.env`
+   - Configurer votre base de données dans le fichier `.env`
+   - Générer la clé de l'application : `php artisan key:generate`
+
+4. **Base de données**
    ```bash
-   php artisan key:generate
-   php artisan storage:link
+   php artisan migrate:fresh
    ```
-6. **Magie d'évaluation (Migrations & Seeders) :**
-   Pour vous éviter de tester sur un site vide, nous avons préparé un "Seeder" professionnel. Lancez cette commande pour créer les tables ET injecter instantanément des fausses formations, professeurs et étudiants :
-   ```bash
-   php artisan migrate --seed
-   ```
-7. **Démarrer le moteur de design :**
-   ```bash
-   npm run build
-   ```
-8. **Démarrer le serveur local :**
+
+5. **Lancement**
    ```bash
    php artisan serve
+   # Dans un autre terminal
+   npm run dev
    ```
 
 ---
 
-## 🔐 Identifiants de Test Administrateur
-
-Si vous avez lancé la commande `migrate --seed`, un compte Super Administrateur de test a automatiquement été créé, ce qui prouve le bon fonctionnement des Factories Laravel !
-
-* **Adresse Email :** `admin@uvbf.bf`
-* **Mot de passe :** `password`
-
-*(Vous avez également la possibilité de créer votre propre compte via `/register` et tester le système d'authentification autonome de Laravel).*
+## 👤 Administration Rapide
+Pour tester l'espace membre immédiatement, utilisez la route :
+`http://127.0.0.1:8000/setup-admin`
+*Identifiant par défaut : admin@uvbf.bf / password*
 
 ---
-Développé avec fierté pour démontrer la maîtrise professionnelle de Laravel MVC.
+
+## 📸 Aperçu
+*(Ajoutez ici vos captures d'écran une fois le site lancé)*
+
+---
+© 2026 Université Virtuelle du Burkina Faso (UVBF)
