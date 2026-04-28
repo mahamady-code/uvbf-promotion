@@ -36,7 +36,7 @@
             <div class="flex justify-between items-center h-24">
                 <!-- Logo -->
                 <a href="{{ route('public.home') }}" class="flex items-center gap-4 group">
-                    <img src="https://uv.bf/wp-content/uploads/2021/04/logo-uv-bf-300x129.png" class="h-14 w-auto transition-transform group-hover:scale-105" alt="UVBF Logo">
+                    <img src="{{ asset('image/logo.png') }}" class="h-14 w-auto transition-transform group-hover:scale-105" alt="UVBF Logo">
                     <div class="h-10 w-px bg-slate-200 hidden md:block"></div>
                     <span class="text-2xl font-extrabold tracking-tight text-slate-900 hidden md:block">UVBF</span>
                 </a>
@@ -99,7 +99,7 @@
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 items-start mb-16">
                 <!-- Description UVBF -->
                 <div class="space-y-6">
-                    <img src="https://uv.bf/wp-content/uploads/2021/04/logo-uv-bf-300x129.png" class="h-16 w-auto brightness-0 invert" alt="Logo UVBF">
+                    <img src="{{ asset('image/logo.png') }}" class="h-16 w-auto brightness-0 invert" alt="Logo UVBF">
                     <div class="text-white font-black text-3xl">UVBF</div>
                     <p class="text-[13px] leading-relaxed text-slate-300">
                         L'Université Virtuelle du Burkina Faso forme les futurs leaders de l'économie numérique africaine grâce à un enseignement flexible et de haute qualité.
