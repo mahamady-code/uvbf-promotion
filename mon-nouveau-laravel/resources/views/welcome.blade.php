@@ -8,17 +8,17 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="lg:grid lg:grid-cols-12 lg:gap-16 items-center">
                 <div class="sm:text-center md:max-w-2xl md:mx-auto lg:col-span-6 lg:text-left" data-aos="fade-right">
-                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold mb-8 border border-emerald-100 shadow-sm">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#008b38]/10 text-[#008b38] text-xs font-bold mb-8 border border-[#008b38]/20 shadow-sm">
                         <span class="relative flex h-3 w-3">
-                          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-                          <span class="relative inline-flex rounded-full h-3 w-3 bg-emerald-500"></span>
+                          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#008b38] opacity-75"></span>
+                          <span class="relative inline-flex rounded-full h-3 w-3 bg-[#008b38]"></span>
                         </span>
                         CAMPAGNE D'INSCRIPTION 2026 • OUVERTE
                     </div>
                     
                     <h1 class="text-6xl md:text-7xl font-black tracking-tighter text-slate-900 mb-6 leading-[0.95]">
                         Devenez l'Architecte du <br/>
-                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 via-emerald-500 to-emerald-400">Futur Numérique</span>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#008b38] via-[#00a844] to-[#008b38]">Futur Numérique</span>
                     </h1>
                     
                     <p class="mt-6 text-lg text-slate-600 sm:text-xl lg:text-lg xl:text-xl mb-10 leading-relaxed max-w-xl">
@@ -26,11 +26,11 @@
                     </p>
                     
                     <div class="flex flex-col sm:flex-row gap-6 sm:justify-center lg:justify-start items-center">
-                        <a href="{{ route('preinscriptions.create') }}" class="group w-full sm:w-auto px-10 py-5 rounded-2xl bg-emerald-600 text-white font-bold hover:bg-emerald-700 transition-all duration-300 shadow-xl shadow-emerald-100 flex justify-center items-center gap-3">
+                        <a href="{{ route('preinscriptions.create') }}" class="group w-full sm:w-auto px-10 py-5 rounded-2xl bg-[#008b38] text-white font-bold hover:bg-[#006e2c] transition-all duration-300 shadow-xl shadow-emerald-100 flex justify-center items-center gap-3">
                             Postuler maintenant
                             <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
                         </a>
-                        <a href="{{ route('public.formations') }}" class="group w-full sm:w-auto px-10 py-5 rounded-2xl bg-white text-slate-900 font-bold border-2 border-slate-100 hover:border-emerald-600 hover:text-emerald-600 transition-all duration-300 flex justify-center items-center gap-2">
+                        <a href="{{ route('public.formations') }}" class="group w-full sm:w-auto px-10 py-5 rounded-2xl bg-white text-slate-900 font-bold border-2 border-slate-100 hover:border-[#008b38] hover:text-[#008b38] transition-all duration-300 flex justify-center items-center gap-2">
                             Voir le cursus
                         </a>
                     </div>
@@ -39,7 +39,7 @@
                 <div class="mt-12 relative sm:max-w-lg sm:mx-auto lg:mt-0 lg:max-w-none lg:mx-0 lg:col-span-6 lg:flex lg:items-center" data-aos="zoom-in">
                     <div class="relative mx-auto w-full rounded-[3rem] shadow-2xl overflow-hidden border-8 border-white">
                         <img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=1470&auto=format&fit=crop" alt="Programmation métier">
-                        <div class="absolute inset-0 bg-gradient-to-tr from-emerald-600/10 to-transparent"></div>
+                        <div class="absolute inset-0 bg-gradient-to-tr from-[#008b38]/10 to-transparent"></div>
                     </div>
                 </div>
             </div>
@@ -52,19 +52,19 @@
             <div class="grid grid-cols-2 md:grid-cols-4 gap-12 text-center">
                 <div data-aos="fade-up" data-aos-delay="100">
                     <div class="text-5xl font-black text-slate-900 mb-2 tracking-tighter">5000+</div>
-                    <div class="text-[10px] font-bold text-emerald-600 uppercase tracking-[0.2em]">Étudiants</div>
+                    <div class="text-[10px] font-bold text-[#008b38] uppercase tracking-[0.2em]">Étudiants</div>
                 </div>
                 <div data-aos="fade-up" data-aos-delay="200">
                     <div class="text-5xl font-black text-slate-900 mb-2 tracking-tighter">50+</div>
-                    <div class="text-[10px] font-bold text-emerald-600 uppercase tracking-[0.2em]">Experts</div>
+                    <div class="text-[10px] font-bold text-[#008b38] uppercase tracking-[0.2em]">Experts</div>
                 </div>
                 <div data-aos="fade-up" data-aos-delay="300">
                     <div class="text-5xl font-black text-slate-900 mb-2 tracking-tighter">100%</div>
-                    <div class="text-[10px] font-bold text-emerald-600 uppercase tracking-[0.2em]">En Ligne</div>
+                    <div class="text-[10px] font-bold text-[#008b38] uppercase tracking-[0.2em]">En Ligne</div>
                 </div>
                 <div data-aos="fade-up" data-aos-delay="400">
                     <div class="text-5xl font-black text-slate-900 mb-2 tracking-tighter">24/7</div>
-                    <div class="text-[10px] font-bold text-emerald-600 uppercase tracking-[0.2em]">Support</div>
+                    <div class="text-[10px] font-bold text-[#008b38] uppercase tracking-[0.2em]">Support</div>
                 </div>
             </div>
         </div>
@@ -81,19 +81,19 @@
                     </p>
                     <div class="space-y-4 mb-10">
                         <div class="flex items-center gap-4">
-                            <div class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center">
+                            <div class="w-6 h-6 rounded-full bg-[#008b38]/10 text-[#008b38] flex items-center justify-center">
                                 <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg>
                             </div>
                             <span class="font-bold text-slate-800 text-sm">Apprentissage flexible et immersif</span>
                         </div>
                         <div class="flex items-center gap-4">
-                            <div class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center">
+                            <div class="w-6 h-6 rounded-full bg-[#008b38]/10 text-[#008b38] flex items-center justify-center">
                                 <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg>
                             </div>
                             <span class="font-bold text-slate-800 text-sm">Diplômes reconnus internationalement</span>
                         </div>
                     </div>
-                    <a href="https://www.youtube.com/channel/UCKZY8DjkR6X9HC-Z7VOHErQ" target="_blank" class="inline-flex items-center gap-3 text-emerald-600 font-bold hover:gap-4 transition-all">
+                    <a href="https://www.youtube.com/channel/UCKZY8DjkR6X9HC-Z7VOHErQ" target="_blank" class="inline-flex items-center gap-3 text-[#008b38] font-bold hover:gap-4 transition-all">
                         Découvrir notre chaîne YouTube
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
                     </a>

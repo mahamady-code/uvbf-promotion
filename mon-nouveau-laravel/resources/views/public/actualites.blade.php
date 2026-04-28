@@ -12,14 +12,14 @@
         <div class="space-y-12 max-w-5xl mx-auto">
             @forelse($actualites as $actu)
             <div class="bg-white rounded-[2.5rem] p-10 shadow-sm border border-slate-100 flex flex-col md:flex-row gap-10 hover:shadow-2xl transition-all duration-500 group" data-aos="fade-up">
-                <div class="md:w-1/4 flex flex-col justify-center">
-                    <div class="text-xs font-black text-emerald-600 uppercase tracking-[0.3em] mb-3">
+                <div class="md:w-1/4 flex flex-col justify-center border-l-4 border-transparent group-hover:border-[#008b38] pl-6 transition-all">
+                    <div class="text-xs font-black text-[#008b38] uppercase tracking-[0.3em] mb-3">
                         {{ \Carbon\Carbon::parse($actu->date_publication ?? $actu->created_at)->translatedFormat('d M. Y') }}
                     </div>
-                    <div class="w-16 h-1.5 bg-emerald-100 rounded-full group-hover:w-24 transition-all duration-500"></div>
+                    <div class="w-16 h-1.5 bg-[#008b38]/10 rounded-full group-hover:w-24 group-hover:bg-[#008b38] transition-all duration-500"></div>
                 </div>
                 <div class="md:w-3/4">
-                    <h3 class="text-3xl font-black text-slate-900 mb-6 group-hover:text-emerald-600 transition-colors">{{ $actu->titre }}</h3>
+                    <h3 class="text-3xl font-black text-slate-900 mb-6 group-hover:text-[#008b38] transition-colors leading-tight">{{ $actu->titre }}</h3>
                     <div class="prose prose-slate text-slate-600 max-w-none leading-relaxed text-lg italic">
                         {!! $actu->contenu !!}
                     </div>
