@@ -24,6 +24,10 @@
             <p class="text-sm text-slate-500 leading-relaxed mb-6 flex-grow line-clamp-3 italic">
                 {{ $f->description }}
             </p>
+            <div class="mb-4 flex items-center gap-2">
+                <span class="w-2 h-2 bg-emerald-500 rounded-full animate-pulse"></span>
+                <span class="text-[10px] font-bold text-slate-400 uppercase tracking-tight">Session 2026-2027 ouverte</span>
+            </div>
             <a href="{{ route('preinscriptions.create') }}" class="group w-full py-3 bg-slate-50 text-slate-900 rounded-xl font-bold text-xs uppercase tracking-widest hover:bg-emerald-600 hover:text-white transition-all duration-300 flex justify-center items-center gap-2">
                 S'inscrire
                 <svg class="w-4 h-4 opacity-0 group-hover:opacity-100 group-hover:translate-x-1 transition-all" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7"></path></svg>
