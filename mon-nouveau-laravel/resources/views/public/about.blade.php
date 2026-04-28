@@ -20,10 +20,10 @@
             <div class="absolute -top-24 -left-24 w-96 h-96 bg-emerald-200/20 rounded-full blur-3xl"></div>
             
             <div class="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-                <div data-aos="fade-right">
+                <div>
                     <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=1470&auto=format&fit=crop" class="rounded-3xl shadow-2xl border-8 border-white" alt="Collaboration numérique">
                 </div>
-                <div class="space-y-10" data-aos="fade-left">
+                <div class="space-y-10">
                     <div class="bg-white/60 backdrop-blur-md p-8 rounded-3xl border border-white shadow-sm hover:shadow-md transition-shadow">
                         <div class="inline-flex items-center justify-center w-12 h-12 bg-emerald-600 text-white rounded-xl mb-6 shadow-lg shadow-emerald-200">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
