@@ -31,11 +31,11 @@
                 
                 <!-- Menu Bureau -->
                 <div class="hidden lg:flex items-center space-x-8">
-                    <a href="{{ route('public.home') }}" class="text-slate-600 hover:text-emerald-600 font-bold text-xs uppercase tracking-widest transition">Accueil</a>
-                    <a href="{{ route('public.about') }}" class="text-slate-600 hover:text-emerald-600 font-bold text-xs uppercase tracking-widest transition">L'UVBF</a>
-                    <a href="{{ route('public.formations') }}" class="text-slate-600 hover:text-emerald-600 font-bold text-xs uppercase tracking-widest transition">Formations</a>
-                    <a href="{{ route('preinscriptions.create') }}" class="text-slate-600 hover:text-emerald-600 font-bold text-xs uppercase tracking-widest transition">Inscription</a>
-                    <a href="{{ route('public.actualites') }}" class="text-slate-600 hover:text-emerald-600 font-bold text-xs uppercase tracking-widest transition">Actualités</a>
+                    <a href="{{ route('public.home') }}" class="text-slate-600 hover:text-emerald-600 font-semibold text-[15px] transition-colors duration-300">Accueil</a>
+                    <a href="{{ route('public.about') }}" class="text-slate-600 hover:text-emerald-600 font-semibold text-[15px] transition-colors duration-300">L'UVBF</a>
+                    <a href="{{ route('public.formations') }}" class="text-slate-600 hover:text-emerald-600 font-semibold text-[15px] transition-colors duration-300">Formations</a>
+                    <a href="{{ route('preinscriptions.create') }}" class="text-slate-600 hover:text-emerald-600 font-semibold text-[15px] transition-colors duration-300">Inscription</a>
+                    <a href="{{ route('public.actualites') }}" class="text-slate-600 hover:text-emerald-600 font-semibold text-[15px] transition-colors duration-300">Actualités</a>
                 </div>
 
                 <!-- Actions -->
