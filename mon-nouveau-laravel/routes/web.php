@@ -93,6 +93,30 @@ Route::get('/injecter-formations', function() {
     return redirect()->route('formations.index')->with('success', 'Les 7 filières officielles ont été créées !');
 });
 
+Route::get('/seed-test-data', function() {
+    $candidats = [
+        ['nom' => 'Traoré', 'prenom' => 'Jean', 'email' => 'jean@example.com', 'formation' => 'Génie logiciel'],
+        ['nom' => 'Sawadogo', 'prenom' => 'Alizeta', 'email' => 'alizeta@example.com', 'formation' => 'Droit'],
+        ['nom' => 'Ouedraogo', 'prenom' => 'Marc', 'email' => 'marc@example.com', 'formation' => 'Mathématiques Informatique'],
+    ];
+
+    foreach($candidats as $c) {
+        $f = \App\Models\Formation::where('titre', $c['formation'])->first();
+        \App\Models\Preinscription::firstOrCreate(
+            ['email' => $c['email']],
+            [
+                'nom' => $c['nom'],
+                'prenom' => $c['prenom'],
+                'telephone' => '+226 70 00 00 00',
+                'diplome' => 'Baccalauréat',
+                'formation_id' => $f->id ?? 1,
+                'message' => 'Je souhaite m\'inscrire à l\'UVBF pour le prestige de sa formation.'
+            ]
+        );
+    }
+    return redirect()->route('preinscriptions.index')->with('success', 'Données de test injectées !');
+});
+
 Route::get('/preinscription', [\App\Http\Controllers\PreinscriptionController::class, 'create'])->name('preinscriptions.create');
 Route::post('/preinscription', [\App\Http\Controllers\PreinscriptionController::class, 'store'])->name('preinscriptions.store');
 
@@ -104,6 +128,7 @@ Route::middleware(['auth'])->group(function () {
     
     Route::get('/preinscriptions/{preinscription}/print', [\App\Http\Controllers\PreinscriptionController::class, 'print'])->name('preinscriptions.print');
     Route::get('/preinscriptions/export', [\App\Http\Controllers\PreinscriptionController::class, 'export'])->name('preinscriptions.export');
+    Route::get('/preinscriptions/export-csv', [\App\Http\Controllers\PreinscriptionController::class, 'exportCsv'])->name('preinscriptions.export.csv');
     Route::get('/preinscriptions', [\App\Http\Controllers\PreinscriptionController::class, 'index'])->name('preinscriptions.index');
     Route::delete('/preinscriptions/{preinscription}', [\App\Http\Controllers\PreinscriptionController::class, 'destroy'])->name('preinscriptions.destroy');
 });

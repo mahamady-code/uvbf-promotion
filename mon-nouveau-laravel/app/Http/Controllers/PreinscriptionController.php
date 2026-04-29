@@ -83,4 +83,36 @@ class PreinscriptionController extends Controller
     {
         return view('preinscriptions.print', compact('preinscription'));
     }
+
+    // Côté Admin : Export CSV pour Excel
+    public function exportCsv()
+    {
+        $preinscriptions = Preinscription::with('formation')->latest()->get();
+        $filename = "candidates_uvbf_" . date('Y-m-d') . ".csv";
+        
+        $handle = fopen('php://output', 'w');
+        fputs($handle, $bom =( chr(0xEF) . chr(0xBB) . chr(0xBF) )); // BOM for Excel UTF-8
+        
+        header('Content-Type: text/csv');
+        header('Content-Disposition: attachment; filename="' . $filename . '"');
+
+        // En-têtes
+        fputcsv($handle, ['ID', 'Nom', 'Prénom', 'Email', 'Téléphone', 'Diplôme', 'Formation', 'Date Inscription'], ';');
+
+        foreach ($preinscriptions as $p) {
+            fputcsv($handle, [
+                $p->id,
+                $p->nom,
+                $p->prenom,
+                $p->email,
+                $p->telephone,
+                $p->diplome,
+                $p->formation->titre ?? 'N/A',
+                $p->created_at->format('d/m/Y H:i')
+            ], ';');
+        }
+
+        fclose($handle);
+        exit;
+    }
 }
