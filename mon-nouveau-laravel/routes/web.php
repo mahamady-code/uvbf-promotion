@@ -50,6 +50,14 @@ Route::get('/setup-admin', function() {
     return redirect('/dashboard')->with('success', 'Compte Admin Créé et Connecté !');
 });
 
+Route::middleware(['auth'])->group(function() {
+    Route::get('/invitation', function() {
+        if (\Illuminate\Support\Facades\Auth::user()->email !== 'admin@uvbf.bf') abort(403);
+        $link = \Illuminate\Support\Facades\URL::temporarySignedRoute('register', now()->addDays(3));
+        return view('admin.invite', compact('link'));
+    })->name('invite.create');
+});
+
 Route::get('/nos-formations', function () {
     return view('public.formations', ['formations' => \App\Models\Formation::all()]);
 })->name('public.formations');

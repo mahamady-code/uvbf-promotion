@@ -12,7 +12,7 @@
                 <div class="inline-flex items-center gap-3 px-5 py-2 rounded-2xl bg-white text-[#006837] text-[10px] font-black uppercase tracking-[0.3em] mb-10 shadow-sm border border-slate-200/60">
                     Savoir & Innovation
                 </div>
-                <h1 class="text-5xl sm:text-7xl font-black text-slate-900 tracking-tighter leading-none mb-8">
+                <h1 class="text-4xl sm:text-6xl md:text-7xl font-black text-slate-900 tracking-tighter leading-none mb-6 md:mb-8">
                     Formations <br><span class="text-[#006837] italic font-serif">d'Excellence.</span>
                 </h1>
                 <p class="text-xl text-slate-500 max-w-3xl leading-relaxed font-medium">
@@ -25,7 +25,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
         <!-- Barre de recherche interactive -->
         <div class="max-w-2xl mx-auto mb-20 relative group" data-aos="fade-up">
-            <input type="text" id="formation-search" placeholder="Rechercher une filière (ex: Informatique, Droit...)" class="w-full px-10 py-6 rounded-[2rem] border-slate-100 bg-slate-50 focus:bg-white focus:border-[#006837] focus:ring-4 focus:ring-emerald-500/5 transition-all font-bold text-slate-900 shadow-sm placeholder:text-slate-400 placeholder:font-medium italic">
+            <input type="text" id="formation-search" placeholder="Rechercher une filière..." class="w-full px-6 py-4 md:px-10 md:py-6 rounded-3xl md:rounded-[2rem] border-slate-100 bg-slate-50 focus:bg-white focus:border-[#006837] focus:ring-4 focus:ring-emerald-500/5 transition-all font-bold text-slate-900 shadow-sm placeholder:text-slate-400 placeholder:font-medium italic text-sm md:text-base">
             <div class="absolute inset-y-0 right-6 flex items-center pointer-events-none text-slate-300 group-focus-within:text-[#006837] transition-colors">
                 <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
             </div>
@@ -34,7 +34,7 @@
         <!-- Grille de formations -->
         <div id="formations-grid" class="grid grid-cols-1 lg:grid-cols-2 gap-12">
             @forelse($formations as $f)
-            <div class="group bg-white rounded-[3.5rem] p-12 border border-slate-100 shadow-sm hover:shadow-[0_40px_80px_-15px_rgba(0,0,0,0.1)] transition-all duration-700 flex flex-col justify-between relative overflow-hidden" data-aos="fade-up">
+            <div class="group bg-white rounded-3xl md:rounded-[3.5rem] p-6 sm:p-8 md:p-12 border border-slate-100 shadow-sm hover:shadow-[0_40px_80px_-15px_rgba(0,0,0,0.1)] transition-all duration-700 flex flex-col justify-between relative overflow-hidden" data-aos="fade-up">
                 <div class="absolute top-0 right-0 w-32 h-32 bg-[#006837]/5 rounded-full blur-2xl -mt-10 -mr-10 group-hover:bg-[#006837]/10 transition-colors"></div>
                 
                 <div class="relative z-10">
@@ -48,11 +48,11 @@
                         </span>
                     </div>
                     
-                    <h3 class="text-3xl md:text-4xl font-black text-slate-900 mb-6 tracking-tight group-hover:text-[#006837] transition-colors leading-tight">
+                    <h3 class="text-2xl sm:text-3xl md:text-4xl font-black text-slate-900 mb-4 md:mb-6 tracking-tight group-hover:text-[#006837] transition-colors leading-tight">
                         {{ $f->titre }}
                     </h3>
                     
-                    <p class="text-lg text-slate-500 leading-relaxed font-medium mb-12 italic">
+                    <p class="text-base md:text-lg text-slate-500 leading-relaxed font-medium mb-8 md:mb-12 italic">
                         {{ $f->description }}
                     </p>
                 </div>

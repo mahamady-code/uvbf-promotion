@@ -31,8 +31,8 @@
                         Dossiers Candidats
                     </x-nav-link>
                     @if(Auth::user()->email === 'admin@uvbf.bf')
-                        <x-nav-link :href="route('register')" :active="request()->routeIs('register')">
-                            Utilisateurs
+                        <x-nav-link :href="route('invite.create')" :active="request()->routeIs('invite.create')">
+                            Générer Invitation
                         </x-nav-link>
                     @endif
                 </div>

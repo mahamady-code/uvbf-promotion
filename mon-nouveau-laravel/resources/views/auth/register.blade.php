@@ -1,18 +1,15 @@
-<x-app-layout>
-    <x-slot name="header">
-        <h2 class="font-black text-2xl text-slate-900 tracking-tighter uppercase">Gestion des Accès Administratifs</h2>
-    </x-slot>
-
+<x-guest-layout>
     <div class="py-12">
         <div class="max-w-2xl mx-auto sm:px-6 lg:px-8">
             <div class="bg-white shadow-2xl shadow-slate-200/50 sm:rounded-[2.5rem] border border-slate-100 overflow-hidden">
                 <div class="p-10 text-gray-900">
-                    <div class="mb-10">
-                        <h3 class="text-xl font-black text-slate-900 mb-2">Créer un nouveau compte</h3>
-                        <p class="text-sm text-slate-500 font-medium">L'utilisateur recevra ses accès pour se connecter à cet espace de gestion.</p>
+                    <div class="mb-10 text-center">
+                        <img src="{{ asset('image/logo.png') }}" class="h-16 w-auto mx-auto mb-4" alt="Logo UVBF">
+                        <h3 class="text-xl font-black text-slate-900 mb-2">Créer votre compte</h3>
+                        <p class="text-sm text-slate-500 font-medium">Bienvenue. Veuillez configurer vos accès pour vous connecter.</p>
                     </div>
 
-                    <form method="POST" action="{{ route('register') }}" class="space-y-8">
+                    <form method="POST" action="{{ request()->fullUrl() }}" class="space-y-8">
                         @csrf
 
                         <!-- Name -->
@@ -47,7 +44,7 @@
 
                         <div class="pt-6 flex justify-end items-center">
                             <button type="submit" style="background-color: #006837;" class="w-full md:w-auto text-white px-10 py-4 rounded-2xl font-black uppercase tracking-widest text-xs hover:opacity-90 transition-all shadow-xl shadow-emerald-900/10 flex items-center justify-center gap-3 group">
-                                Créer l'accès administratif
+                                Créer mon compte
                                 <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path></svg>
                             </button>
                         </div>
@@ -56,4 +53,4 @@
             </div>
         </div>
     </div>
-</x-app-layout>
+</x-guest-layout>
